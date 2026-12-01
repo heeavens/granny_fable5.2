@@ -1,0 +1,2365 @@
+[
+ {
+  "name": "key_front_door",
+  "file": "Items/key_front_door.fbx",
+  "group": "Items",
+  "size": [
+   0.0349,
+   0.0937,
+   0.0088
+  ],
+  "bbox_min": [
+   -0.0175,
+   -0.0762,
+   -0.0044
+  ],
+  "bbox_max": [
+   0.0175,
+   0.0175,
+   0.0044
+  ],
+  "tris": 1310,
+  "materials": [
+   "M_Brass"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "key_nursery",
+  "file": "Items/key_nursery.fbx",
+  "group": "Items",
+  "size": [
+   0.0401,
+   0.1047,
+   0.0079
+  ],
+  "bbox_min": [
+   -0.019,
+   -0.0535,
+   -0.0029
+  ],
+  "bbox_max": [
+   0.0211,
+   0.0512,
+   0.005
+  ],
+  "tris": 850,
+  "materials": [
+   "M_Steel",
+   "M_FabricRed"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "key_safe",
+  "file": "Items/key_safe.fbx",
+  "group": "Items",
+  "size": [
+   0.021,
+   0.0549,
+   0.0034
+  ],
+  "bbox_min": [
+   -0.0105,
+   -0.0454,
+   -0.0017
+  ],
+  "bbox_max": [
+   0.0105,
+   0.0095,
+   0.0017
+  ],
+  "tris": 492,
+  "materials": [
+   "M_PaintBlack",
+   "M_Steel"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "key_boathouse",
+  "file": "Items/key_boathouse.fbx",
+  "group": "Items",
+  "size": [
+   0.0879,
+   0.1632,
+   0.0298
+  ],
+  "bbox_min": [
+   -0.0172,
+   -0.0925,
+   -0.0054
+  ],
+  "bbox_max": [
+   0.0707,
+   0.0707,
+   0.0244
+  ],
+  "tris": 1170,
+  "materials": [
+   "M_Rust",
+   "M_Cork",
+   "M_PaintRed",
+   "M_Rope"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "key_padlock",
+  "file": "Items/key_padlock.fbx",
+  "group": "Items",
+  "size": [
+   0.0195,
+   0.06,
+   0.0091
+  ],
+  "bbox_min": [
+   -0.0095,
+   -0.0505,
+   -0.0046
+  ],
+  "bbox_max": [
+   0.01,
+   0.0095,
+   0.0046
+  ],
+  "tris": 402,
+  "materials": [
+   "M_Rust"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "crowbar",
+  "file": "Items/crowbar.fbx",
+  "group": "Items",
+  "size": [
+   0.03,
+   0.6325,
+   0.1354
+  ],
+  "bbox_min": [
+   -0.015,
+   -0.3645,
+   -0.0095
+  ],
+  "bbox_max": [
+   0.015,
+   0.268,
+   0.1259
+  ],
+  "tris": 248,
+  "materials": [
+   "M_PaintRed",
+   "M_Steel"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "bolt_cutters",
+  "file": "Items/bolt_cutters.fbx",
+  "group": "Items",
+  "size": [
+   0.1161,
+   0.5811,
+   0.0251
+  ],
+  "bbox_min": [
+   -0.058,
+   -0.4888,
+   -0.0125
+  ],
+  "bbox_max": [
+   0.058,
+   0.0923,
+   0.0125
+  ],
+  "tris": 2096,
+  "materials": [
+   "M_Steel",
+   "M_PaintRed",
+   "M_SteelDark",
+   "M_RubberBlack"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "origin between the two rubber grips"
+ },
+ {
+  "name": "screwdriver",
+  "file": "Items/screwdriver.fbx",
+  "group": "Items",
+  "size": [
+   0.0314,
+   0.23,
+   0.0306
+  ],
+  "bbox_min": [
+   -0.0157,
+   -0.18,
+   -0.0153
+  ],
+  "bbox_max": [
+   0.0157,
+   0.05,
+   0.0153
+  ],
+  "tris": 460,
+  "materials": [
+   "M_WoodLight",
+   "M_Steel"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "fuse",
+  "file": "Items/fuse.fbx",
+  "group": "Items",
+  "size": [
+   0.024,
+   0.08,
+   0.024
+  ],
+  "bbox_min": [
+   -0.012,
+   -0.04,
+   -0.012
+  ],
+  "bbox_max": [
+   0.012,
+   0.04,
+   0.012
+  ],
+  "tris": 288,
+  "materials": [
+   "M_Ceramic",
+   "M_Paper",
+   "M_Brass"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "fuel_can",
+  "file": "Items/fuel_can.fbx",
+  "group": "Items",
+  "size": [
+   0.288,
+   0.136,
+   0.3403
+  ],
+  "bbox_min": [
+   -0.144,
+   -0.068,
+   -0.004
+  ],
+  "bbox_max": [
+   0.144,
+   0.068,
+   0.3363
+  ],
+  "tris": 1136,
+  "materials": [
+   "M_PaintRed",
+   "M_SteelDark",
+   "M_Steel"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "origin bottom centre; spout at -X top"
+ },
+ {
+  "name": "spark_plug",
+  "file": "Items/spark_plug.fbx",
+  "group": "Items",
+  "size": [
+   0.019,
+   0.08,
+   0.021
+  ],
+  "bbox_min": [
+   -0.0095,
+   -0.04,
+   -0.0105
+  ],
+  "bbox_max": [
+   0.0095,
+   0.04,
+   0.0105
+  ],
+  "tris": 1024,
+  "materials": [
+   "M_Steel",
+   "M_Ceramic"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "starter_cord",
+  "file": "Items/starter_cord.fbx",
+  "group": "Items",
+  "size": [
+   0.1536,
+   0.2065,
+   0.0322
+  ],
+  "bbox_min": [
+   -0.0757,
+   -0.0115,
+   -0.0115
+  ],
+  "bbox_max": [
+   0.0779,
+   0.195,
+   0.0207
+  ],
+  "tris": 1264,
+  "materials": [
+   "M_Rope",
+   "M_WoodLight"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "origin at the T-handle centre; coil lies at +Y"
+ },
+ {
+  "name": "flare_gun",
+  "file": "Items/flare_gun.fbx",
+  "group": "Items",
+  "size": [
+   0.041,
+   0.2248,
+   0.1726
+  ],
+  "bbox_min": [
+   -0.0205,
+   -0.195,
+   -0.0562
+  ],
+  "bbox_max": [
+   0.0205,
+   0.0298,
+   0.1164
+  ],
+  "tris": 1182,
+  "materials": [
+   "M_Steel",
+   "M_PaintRed",
+   "M_PaintBlack"
+  ],
+  "parts": [],
+  "anchors": {
+   "muzzle": [
+    0,
+    -0.195,
+    0.077
+   ]
+  }
+ },
+ {
+  "name": "flare_cartridge",
+  "file": "Items/flare_cartridge.fbx",
+  "group": "Items",
+  "size": [
+   0.0276,
+   0.0904,
+   0.0276
+  ],
+  "bbox_min": [
+   -0.0138,
+   -0.045,
+   -0.0138
+  ],
+  "bbox_max": [
+   0.0138,
+   0.0454,
+   0.0138
+  ],
+  "tris": 284,
+  "materials": [
+   "M_Brass",
+   "M_Steel",
+   "M_PaintRed",
+   "M_Paper"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "journal_page",
+  "file": "Items/journal_page.fbx",
+  "group": "Items",
+  "size": [
+   0.148,
+   0.21,
+   0.0088
+  ],
+  "bbox_min": [
+   -0.074,
+   -0.105,
+   -0.0006
+  ],
+  "bbox_max": [
+   0.074,
+   0.105,
+   0.0082
+  ],
+  "tris": 560,
+  "materials": [
+   "M_Paper"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "UV 0-1 over sheet, +V toward +Y (top of text); double-sided"
+ },
+ {
+  "name": "locket",
+  "file": "Items/locket.fbx",
+  "group": "Items",
+  "size": [
+   0.0382,
+   0.0933,
+   0.0095
+  ],
+  "bbox_min": [
+   -0.0201,
+   -0.0206,
+   -0.0042
+  ],
+  "bbox_max": [
+   0.0181,
+   0.0727,
+   0.0053
+  ],
+  "tris": 1408,
+  "materials": [
+   "M_Brass"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "music_box",
+  "file": "Items/music_box.fbx",
+  "group": "Items",
+  "size": [
+   0.1725,
+   0.1091,
+   0.0715
+  ],
+  "bbox_min": [
+   -0.072,
+   -0.0538,
+   0.0
+  ],
+  "bbox_max": [
+   0.1005,
+   0.0553,
+   0.0715
+  ],
+  "tris": 1482,
+  "materials": [
+   "M_WoodDark",
+   "M_Brass",
+   "M_Steel"
+  ],
+  "parts": [
+   {
+    "name": "Crank",
+    "origin": [
+     0.07,
+     0.012,
+     0.0245
+    ],
+    "note": "axle along X"
+   },
+   {
+    "name": "Lid",
+    "origin": [
+     0.0,
+     0.052,
+     0.0455
+    ],
+    "note": "hinge axis along X at back top edge; open = rotate about +X (Blender) by negative angle"
+   }
+  ],
+  "anchors": {},
+  "note": "origin bottom centre"
+ },
+ {
+  "name": "padlock",
+  "file": "Items/padlock.fbx",
+  "group": "Items",
+  "size": [
+   0.06,
+   0.0276,
+   0.1325
+  ],
+  "bbox_min": [
+   -0.03,
+   -0.0151,
+   -0.04
+  ],
+  "bbox_max": [
+   0.03,
+   0.0125,
+   0.0925
+  ],
+  "tris": 808,
+  "materials": [
+   "M_Rust",
+   "M_Brass",
+   "M_SteelDark",
+   "M_Steel"
+  ],
+  "parts": [
+   {
+    "name": "Shackle",
+    "origin": [
+     0.019,
+     0.0,
+     0.04
+    ],
+    "note": "origin where the fixed (+X) leg meets the body top; lift along Z and rotate about Z to open"
+   }
+  ],
+  "anchors": {
+   "keyhole": [
+    0,
+    -0.0145,
+    -0.012
+   ]
+  },
+  "note": "origin body centre, keyhole on -Y face"
+ },
+ {
+  "name": "chain",
+  "file": "Items/chain.fbx",
+  "group": "Items",
+  "size": [
+   0.6972,
+   0.0271,
+   0.0262
+  ],
+  "bbox_min": [
+   -0.3487,
+   -0.0135,
+   -0.0131
+  ],
+  "bbox_max": [
+   0.3486,
+   0.0135,
+   0.0131
+  ],
+  "tris": 3168,
+  "materials": [
+   "M_SteelDark"
+  ],
+  "parts": [],
+  "anchors": {}
+ },
+ {
+  "name": "plank",
+  "file": "Items/plank.fbx",
+  "group": "Items",
+  "size": [
+   1.307,
+   0.15,
+   0.0369
+  ],
+  "bbox_min": [
+   -0.652,
+   -0.075,
+   -0.017
+  ],
+  "bbox_max": [
+   0.655,
+   0.075,
+   0.0199
+  ],
+  "tris": 404,
+  "materials": [
+   "M_WoodWeathered",
+   "M_Rust"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "long axis X, lies flat (normal +Z), origin centre"
+ },
+ {
+  "name": "lantern",
+  "file": "Items/lantern.fbx",
+  "group": "Items",
+  "size": [
+   0.157,
+   0.13,
+   0.2925
+  ],
+  "bbox_min": [
+   -0.0785,
+   -0.065,
+   0.0
+  ],
+  "bbox_max": [
+   0.0785,
+   0.065,
+   0.2925
+  ],
+  "tris": 2202,
+  "materials": [
+   "M_PaintGreen",
+   "M_Brass",
+   "M_SteelDark",
+   "M_Steel",
+   "M_Emissive",
+   "M_GlassWarm"
+  ],
+  "parts": [
+   {
+    "name": "Flame",
+    "origin": [
+     0.0,
+     0.0,
+     0.092
+    ],
+    "note": "origin at flame base"
+   },
+   {
+    "name": "Globe",
+    "origin": [
+     0.0,
+     0.0,
+     0.137
+    ],
+    "note": "glass globe, origin at its centre"
+   }
+  ],
+  "anchors": {
+   "bail_top": [
+    0,
+    0,
+    0.291
+   ],
+   "flame": [
+    0,
+    0,
+    0.11
+   ]
+  },
+  "note": "origin bottom centre; bail handle upright (carry point = bail_top)"
+ },
+ {
+  "name": "doll",
+  "file": "Items/doll.fbx",
+  "group": "Items",
+  "size": [
+   0.186,
+   0.2827,
+   0.0702
+  ],
+  "bbox_min": [
+   -0.084,
+   -0.1532,
+   -0.0181
+  ],
+  "bbox_max": [
+   0.102,
+   0.1294,
+   0.0521
+  ],
+  "tris": 1896,
+  "materials": [
+   "M_Fabric",
+   "M_FabricDark",
+   "M_PaintBlack",
+   "M_Rope"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "lies on its back, head toward +Y, face +Z; origin near torso centre, rests on z=0"
+ },
+ {
+  "name": "boat_hook",
+  "file": "Items/boat_hook.fbx",
+  "group": "Items",
+  "size": [
+   0.0385,
+   1.6,
+   0.1132
+  ],
+  "bbox_min": [
+   -0.018,
+   -1.1,
+   -0.0171
+  ],
+  "bbox_max": [
+   0.0205,
+   0.5,
+   0.0961
+  ],
+  "tris": 456,
+  "materials": [
+   "M_WoodLight",
+   "M_SteelDark"
+  ],
+  "parts": [],
+  "anchors": {
+   "tip": [
+    0,
+    -1.1,
+    0
+   ]
+  },
+  "note": "origin 0.5 m from butt; spike points -Y, hook curls toward +Z"
+ },
+ {
+  "name": "poker",
+  "file": "Items/poker.fbx",
+  "group": "Items",
+  "size": [
+   0.0731,
+   0.7526,
+   0.014
+  ],
+  "bbox_min": [
+   -0.029,
+   -0.652,
+   -0.007
+  ],
+  "bbox_max": [
+   0.0441,
+   0.1006,
+   0.007
+  ],
+  "tris": 912,
+  "materials": [
+   "M_SteelDark"
+  ],
+  "parts": [],
+  "anchors": {
+   "tip": [
+    0,
+    -0.652,
+    0
+   ]
+  },
+  "note": "origin at the grip; hooked tip at -Y"
+ },
+ {
+  "name": "door_interior",
+  "file": "Props/door_interior.fbx",
+  "group": "Props",
+  "size": [
+   0.9065,
+   0.1798,
+   2.05
+  ],
+  "bbox_min": [
+   -0.0065,
+   -0.0899,
+   0.0
+  ],
+  "bbox_max": [
+   0.9,
+   0.0899,
+   2.05
+  ],
+  "tris": 1216,
+  "materials": [
+   "M_WoodDark",
+   "M_Brass",
+   "M_SteelDark"
+  ],
+  "parts": [],
+  "anchors": {
+   "keyhole_front": [
+    0.835,
+    -0.028,
+    0.935
+   ],
+   "keyhole_back": [
+    0.835,
+    0.028,
+    0.935
+   ],
+   "handle": [
+    0.78,
+    0,
+    1.035
+   ]
+  },
+  "note": "origin at hinge edge bottom, leaf x 0..0.90, thickness centred y=0; handles/keyholes both faces; hinge knuckles on +Y face"
+ },
+ {
+  "name": "door_heavy",
+  "file": "Props/door_heavy.fbx",
+  "group": "Props",
+  "size": [
+   0.9154,
+   0.124,
+   2.0493
+  ],
+  "bbox_min": [
+   -0.0164,
+   -0.039,
+   0.0
+  ],
+  "bbox_max": [
+   0.899,
+   0.085,
+   2.0493
+  ],
+  "tris": 2136,
+  "materials": [
+   "M_WoodWeathered",
+   "M_SteelDark",
+   "M_PaintBlack"
+  ],
+  "parts": [],
+  "anchors": {
+   "keyhole_front": [
+    0.8,
+    -0.026,
+    0.945
+   ],
+   "keyhole_back": [
+    0.8,
+    0.021,
+    0.945
+   ],
+   "handle": [
+    0.8,
+    0,
+    1.08
+   ]
+  },
+  "note": "origin at hinge edge bottom, leaf x 0..0.90; strap hinges + ring pull on -Y face, ledges/braces + D-pull on +Y face"
+ },
+ {
+  "name": "door_frame",
+  "file": "Props/door_frame.fbx",
+  "group": "Props",
+  "size": [
+   1.112,
+   0.22,
+   2.15
+  ],
+  "bbox_min": [
+   -0.556,
+   -0.11,
+   0.0
+  ],
+  "bbox_max": [
+   0.556,
+   0.11,
+   2.15
+  ],
+  "tris": 348,
+  "materials": [
+   "M_WoodDark"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "origin bottom centre of the 0.90x2.05 opening, wall (0.16) centred on y=0; liner intrudes 4 mm into the opening; place door leaf hinge at x=-0.45 (or +0.45), y=0"
+ },
+ {
+  "name": "window",
+  "file": "Props/window.fbx",
+  "group": "Props",
+  "size": [
+   1.12,
+   0.215,
+   1.375
+  ],
+  "bbox_min": [
+   -0.56,
+   -0.135,
+   -0.075
+  ],
+  "bbox_max": [
+   0.56,
+   0.08,
+   1.3
+  ],
+  "tris": 518,
+  "materials": [
+   "M_PaintWhite",
+   "M_Brass",
+   "M_Glass"
+  ],
+  "parts": [
+   {
+    "name": "Glass",
+    "origin": [
+     0.0,
+     0.0,
+     0.65
+    ],
+    "note": "single quad at mid-thickness, normal -Y, UV 0-1"
+   }
+  ],
+  "anchors": {},
+  "note": "origin bottom centre of the 1.00x1.30 opening; sill board projects on -Y (interior) side and 6 cm past the opening each side"
+ },
+ {
+  "name": "wardrobe",
+  "file": "Props/wardrobe.fbx",
+  "group": "Props",
+  "size": [
+   1.1,
+   0.625,
+   2.0
+  ],
+  "bbox_min": [
+   -0.55,
+   -0.325,
+   0.0
+  ],
+  "bbox_max": [
+   0.55,
+   0.3,
+   2.0
+  ],
+  "tris": 1576,
+  "materials": [
+   "M_WoodDark",
+   "M_Brass"
+  ],
+  "parts": [
+   {
+    "name": "DoorL",
+    "origin": [
+     -0.515,
+     -0.27,
+     0.12
+    ],
+    "note": "hinge on outer (-X) edge, vertical axis; open by rotating about Z"
+   },
+   {
+    "name": "DoorR",
+    "origin": [
+     0.515,
+     -0.27,
+     0.12
+    ],
+    "note": "hinge on outer (+X) edge"
+   }
+  ],
+  "anchors": {
+   "hide_eye": [
+    0,
+    0.0,
+    1.45
+   ],
+   "interior_floor": [
+    0,
+    0,
+    0.12
+   ]
+  },
+  "note": "front at y=-0.30; hollow interior 1.00 x 0.555 x 1.76; upper door panels are open louvres"
+ },
+ {
+  "name": "dresser",
+  "file": "Props/dresser.fbx",
+  "group": "Props",
+  "size": [
+   0.95,
+   0.519,
+   0.88
+  ],
+  "bbox_min": [
+   -0.475,
+   -0.279,
+   0.0
+  ],
+  "bbox_max": [
+   0.475,
+   0.24,
+   0.88
+  ],
+  "tris": 1344,
+  "materials": [
+   "M_WoodDark",
+   "M_Brass"
+  ],
+  "parts": [
+   {
+    "name": "Drawer1",
+    "origin": [
+     0.0,
+     -0.02,
+     0.725
+    ],
+    "note": "top drawer; slides toward -Y (max ~0.36); inner floor z=0.633"
+   },
+   {
+    "name": "Drawer2",
+    "origin": [
+     0.0,
+     -0.02,
+     0.48
+    ],
+    "note": "middle; inner floor z=0.383"
+   },
+   {
+    "name": "Drawer3",
+    "origin": [
+     0.0,
+     -0.02,
+     0.225
+    ],
+    "note": "bottom; inner floor z=0.123"
+   }
+  ],
+  "anchors": {},
+  "note": "front at y=-0.24; drawer interior 0.856 x 0.404 x ~0.17"
+ },
+ {
+  "name": "nightstand",
+  "file": "Props/nightstand.fbx",
+  "group": "Props",
+  "size": [
+   0.45,
+   0.435,
+   0.58
+  ],
+  "bbox_min": [
+   -0.225,
+   -0.235,
+   0.0
+  ],
+  "bbox_max": [
+   0.225,
+   0.2,
+   0.58
+  ],
+  "tris": 514,
+  "materials": [
+   "M_WoodDark",
+   "M_Brass"
+  ],
+  "parts": [
+   {
+    "name": "Drawer1",
+    "origin": [
+     0.0,
+     -0.02,
+     0.462
+    ],
+    "note": "slides toward -Y (max ~0.30); inner floor z=0.389"
+   }
+  ],
+  "anchors": {},
+  "note": "open shelf at z=0.158; top at z=0.58"
+ },
+ {
+  "name": "kitchen_cabinet",
+  "file": "Props/kitchen_cabinet.fbx",
+  "group": "Props",
+  "size": [
+   0.9,
+   0.6289,
+   0.9
+  ],
+  "bbox_min": [
+   -0.45,
+   -0.3289,
+   0.0
+  ],
+  "bbox_max": [
+   0.45,
+   0.3,
+   0.9
+  ],
+  "tris": 412,
+  "materials": [
+   "M_WoodDark",
+   "M_PaintGreen",
+   "M_Steel"
+  ],
+  "parts": [
+   {
+    "name": "DoorL",
+    "origin": [
+     -0.438,
+     -0.27,
+     0.125
+    ],
+    "note": "hinge on outer (-X) edge"
+   },
+   {
+    "name": "DoorR",
+    "origin": [
+     0.438,
+     -0.27,
+     0.125
+    ],
+    "note": "hinge on outer (+X) edge"
+   }
+  ],
+  "anchors": {
+   "shelf_low": [
+    0,
+    0,
+    0.12
+   ],
+   "shelf_mid": [
+    0,
+    0.02,
+    0.485
+   ],
+   "counter_top": [
+    0,
+    0,
+    0.9
+   ]
+  },
+  "note": "counter top z=0.90; inside floor z=0.12, shelf z=0.485"
+ },
+ {
+  "name": "wall_cabinet",
+  "file": "Props/wall_cabinet.fbx",
+  "group": "Props",
+  "size": [
+   0.8,
+   0.356,
+   0.6
+  ],
+  "bbox_min": [
+   -0.4,
+   -0.356,
+   0.0
+  ],
+  "bbox_max": [
+   0.4,
+   0.0,
+   0.6
+  ],
+  "tris": 444,
+  "materials": [
+   "M_PaintGreen",
+   "M_Steel"
+  ],
+  "parts": [
+   {
+    "name": "DoorL",
+    "origin": [
+     -0.398,
+     -0.3,
+     0.005
+    ],
+    "note": "hinge on outer (-X) edge"
+   },
+   {
+    "name": "DoorR",
+    "origin": [
+     0.398,
+     -0.3,
+     0.005
+    ],
+    "note": "hinge on outer (+X) edge"
+   }
+  ],
+  "anchors": {
+   "shelf_low": [
+    0,
+    -0.15,
+    0.015
+   ],
+   "shelf_mid": [
+    0,
+    -0.15,
+    0.312
+   ]
+  },
+  "note": "origin back bottom centre, back on wall plane y=0"
+ },
+ {
+  "name": "bed",
+  "file": "Props/bed.fbx",
+  "group": "Props",
+  "size": [
+   0.9783,
+   2.0143,
+   1.102
+  ],
+  "bbox_min": [
+   -0.519,
+   -1.0071,
+   0.0
+  ],
+  "bbox_max": [
+   0.4592,
+   1.0071,
+   1.102
+  ],
+  "tris": 3448,
+  "materials": [
+   "M_SteelDark",
+   "M_Brass",
+   "M_Fabric",
+   "M_FabricDark"
+  ],
+  "parts": [],
+  "anchors": {
+   "pillow": [
+    0,
+    0.74,
+    0.6
+   ],
+   "under": [
+    0,
+    0,
+    0.18
+   ]
+  },
+  "note": "long axis Y, headboard at +Y; mattress top z=0.525; clear height under frame 0.365; blanket hangs over -X side to z~0.2"
+ },
+ {
+  "name": "cradle",
+  "file": "Props/cradle.fbx",
+  "group": "Props",
+  "size": [
+   0.88,
+   0.5301,
+   0.649
+  ],
+  "bbox_min": [
+   -0.44,
+   -0.2651,
+   -0.03
+  ],
+  "bbox_max": [
+   0.44,
+   0.2651,
+   0.6189
+  ],
+  "tris": 1188,
+  "materials": [
+   "M_WoodDark",
+   "M_Fabric"
+  ],
+  "parts": [],
+  "anchors": {
+   "bedding": [
+    0,
+    0,
+    0.28
+   ]
+  },
+  "note": "long axis X (0.95), rockers across Y so it rocks about the X axis; hood end at +X"
+ },
+ {
+  "name": "safe",
+  "file": "Props/safe.fbx",
+  "group": "Props",
+  "size": [
+   0.5,
+   0.5434,
+   0.65
+  ],
+  "bbox_min": [
+   -0.25,
+   -0.2934,
+   0.0
+  ],
+  "bbox_max": [
+   0.25,
+   0.25,
+   0.65
+  ],
+  "tris": 1368,
+  "materials": [
+   "M_SteelDark",
+   "M_PaintGreen",
+   "M_Brass",
+   "M_PaintBlack",
+   "M_Steel"
+  ],
+  "parts": [
+   {
+    "name": "Door",
+    "origin": [
+     -0.21,
+     -0.25,
+     0.072
+    ],
+    "note": "hinge on left (-X) front edge, vertical axis; opens by rotating about Z (negative angle in Blender)"
+   },
+   {
+    "name": "Handle",
+    "origin": [
+     0.07,
+     -0.257,
+     0.34
+    ],
+    "note": "child of Door; three-spoke wheel, spins about the Y axis"
+   }
+  ],
+  "anchors": {
+   "keyhole": [
+    -0.09,
+    -0.262,
+    0.34
+   ],
+   "shelf": [
+    0,
+    0,
+    0.345
+   ],
+   "floor": [
+    0,
+    0,
+    0.07
+   ]
+  },
+  "note": "front at y=-0.25; interior 0.42 x 0.40 x 0.54 with shelf at z=0.345"
+ },
+ {
+  "name": "fuse_box",
+  "file": "Props/fuse_box.fbx",
+  "group": "Props",
+  "size": [
+   0.462,
+   0.194,
+   1.22
+  ],
+  "bbox_min": [
+   -0.237,
+   -0.194,
+   0.0
+  ],
+  "bbox_max": [
+   0.225,
+   0.0,
+   1.22
+  ],
+  "tris": 2488,
+  "materials": [
+   "M_SteelDark",
+   "M_PaintBlack",
+   "M_Ceramic",
+   "M_Brass",
+   "M_Paper",
+   "M_Steel",
+   "M_PaintGreen",
+   "M_PaintRed",
+   "M_Copper"
+  ],
+  "parts": [
+   {
+    "name": "Door",
+    "origin": [
+     -0.225,
+     -0.16,
+     0.0
+    ],
+    "note": "hinged on left (-X) front edge, vertical axis"
+   },
+   {
+    "name": "Lever",
+    "origin": [
+     0.0,
+     -0.052,
+     0.13
+    ],
+    "note": "knife switch modelled OFF (blade points 50 deg below horizontal toward the viewer); ON = rotate about X by -140 deg in Blender axes so the blade stands vertical into the top jaws"
+   }
+  ],
+  "anchors": {
+   "fuse_slot": [
+    0.045,
+    -0.061,
+    0.44
+   ],
+   "lever_handle": [
+    0.0,
+    -0.1278,
+    0.0396
+   ],
+   "door_latch": [
+    0.185,
+    -0.19,
+    0.31
+   ]
+  },
+  "note": "origin back centre at box bottom, back on wall plane y=0; fuse holders 1..4 left to right (x=-0.135,-0.045,0.045,0.135), holder 3 is empty; fuse axis vertical"
+ },
+ {
+  "name": "vent",
+  "file": "Props/vent.fbx",
+  "group": "Props",
+  "size": [
+   0.61,
+   0.3218,
+   0.46
+  ],
+  "bbox_min": [
+   -0.305,
+   -0.0218,
+   -0.23
+  ],
+  "bbox_max": [
+   0.305,
+   0.3,
+   0.23
+  ],
+  "tris": 756,
+  "materials": [
+   "M_SteelDark",
+   "M_Rust",
+   "M_Steel",
+   "M_PaintBlack"
+  ],
+  "parts": [
+   {
+    "name": "Grate",
+    "origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": "louvred cover on wall plane, origin centre; pull toward -Y to remove"
+   }
+  ],
+  "anchors": {
+   "screw1": [
+    -0.287,
+    -0.018,
+    0.212
+   ],
+   "screw2": [
+    0.287,
+    -0.018,
+    0.212
+   ],
+   "screw3": [
+    -0.287,
+    -0.018,
+    -0.212
+   ],
+   "screw4": [
+    0.287,
+    -0.018,
+    -0.212
+   ],
+   "inside": [
+    0,
+    0.15,
+    -0.19
+   ]
+  },
+  "note": "origin centre of the 0.55x0.40 hole on the wall plane y=0; duct box goes 0.30 into +Y; duct floor at z=-0.196"
+ },
+ {
+  "name": "crate_nailed",
+  "file": "Props/crate_nailed.fbx",
+  "group": "Props",
+  "size": [
+   0.7204,
+   0.5,
+   0.4523
+  ],
+  "bbox_min": [
+   -0.3602,
+   -0.25,
+   0.0
+  ],
+  "bbox_max": [
+   0.3602,
+   0.25,
+   0.4523
+  ],
+  "tris": 1552,
+  "materials": [
+   "M_WoodWeathered",
+   "M_Rust"
+  ],
+  "parts": [
+   {
+    "name": "Lid",
+    "origin": [
+     0.0,
+     0.25,
+     0.432
+    ],
+    "note": "origin on back (+Y) top edge; hinge-open about X or lift off"
+   }
+  ],
+  "anchors": {
+   "inside": [
+    0,
+    0,
+    0.04
+   ]
+  },
+  "note": "hollow slatted crate on two skids, inner floor z=0.036"
+ },
+ {
+  "name": "bathtub",
+  "file": "Props/bathtub.fbx",
+  "group": "Props",
+  "size": [
+   1.735,
+   0.75,
+   0.7822
+  ],
+  "bbox_min": [
+   -0.825,
+   -0.375,
+   -0.0002
+  ],
+  "bbox_max": [
+   0.91,
+   0.375,
+   0.782
+  ],
+  "tris": 2284,
+  "materials": [
+   "M_Ceramic",
+   "M_SteelDark",
+   "M_Brass",
+   "M_Steel"
+  ],
+  "parts": [],
+  "anchors": {
+   "water_surface": [
+    0,
+    0,
+    0.5
+   ],
+   "tap": [
+    0.74,
+    0,
+    0.69
+   ]
+  },
+  "note": "long axis X; taps/standpipes stand outside the +X end (bbox x up to ~0.91); rim z=0.60; inner floor z=0.165"
+ },
+ {
+  "name": "toilet",
+  "file": "Props/toilet.fbx",
+  "group": "Props",
+  "size": [
+   0.64,
+   0.5969,
+   2.09
+  ],
+  "bbox_min": [
+   -0.265,
+   -0.5944,
+   0.0
+  ],
+  "bbox_max": [
+   0.375,
+   0.0025,
+   2.09
+  ],
+  "tris": 1222,
+  "materials": [
+   "M_Ceramic",
+   "M_WaterDark",
+   "M_WoodDark",
+   "M_Brass",
+   "M_SteelDark"
+  ],
+  "parts": [],
+  "anchors": {
+   "pull": [
+    0.355,
+    -0.11,
+    1.17
+   ],
+   "seat": [
+    0,
+    -0.34,
+    0.42
+   ]
+  },
+  "note": "back on wall plane y=0; high-level cistern centre z=1.90, top z=2.09; pull chain handle on the +X side"
+ },
+ {
+  "name": "sink",
+  "file": "Props/sink.fbx",
+  "group": "Props",
+  "size": [
+   0.55,
+   0.42,
+   0.653
+  ],
+  "bbox_min": [
+   -0.275,
+   -0.42,
+   0.452
+  ],
+  "bbox_max": [
+   0.275,
+   0.0,
+   1.105
+  ],
+  "tris": 1720,
+  "materials": [
+   "M_Ceramic",
+   "M_Steel",
+   "M_Brass",
+   "M_SteelDark"
+  ],
+  "parts": [],
+  "anchors": {
+   "tap_cold": [
+    0.15,
+    -0.13,
+    0.885
+   ],
+   "tap_hot": [
+    -0.15,
+    -0.13,
+    0.885
+   ],
+   "basin": [
+    0,
+    -0.21,
+    0.72
+   ]
+  },
+  "note": "wall-hung, back on wall plane y=0, origin at floor; rim z=0.853; splashback to z=1.105"
+ },
+ {
+  "name": "stove",
+  "file": "Props/stove.fbx",
+  "group": "Props",
+  "size": [
+   0.95,
+   0.694,
+   2.6
+  ],
+  "bbox_min": [
+   -0.475,
+   -0.384,
+   0.0
+  ],
+  "bbox_max": [
+   0.475,
+   0.31,
+   2.6
+  ],
+  "tris": 2796,
+  "materials": [
+   "M_SteelDark",
+   "M_PaintBlack",
+   "M_Steel",
+   "M_Brass"
+  ],
+  "parts": [],
+  "anchors": {
+   "hob_big": [
+    -0.26,
+    0.02,
+    0.855
+   ],
+   "hob_small": [
+    0.28,
+    -0.1,
+    0.855
+   ],
+   "firebox": [
+    -0.265,
+    -0.33,
+    0.615
+   ],
+   "oven": [
+    0.185,
+    -0.33,
+    0.5
+   ],
+   "flue_top": [
+    0.3,
+    0.215,
+    2.6
+   ]
+  },
+  "note": "cast-iron range, front (doors) at -Y, back at +Y; cook top z=0.85; flue pipe d=0.13 rises from the back right to z=2.60"
+ },
+ {
+  "name": "ceiling_lamp",
+  "file": "Props/ceiling_lamp.fbx",
+  "group": "Props",
+  "size": [
+   0.326,
+   0.326,
+   0.735
+  ],
+  "bbox_min": [
+   -0.163,
+   -0.163,
+   -0.735
+  ],
+  "bbox_max": [
+   0.163,
+   0.163,
+   0.0
+  ],
+  "tris": 666,
+  "materials": [
+   "M_PaintBlack",
+   "M_Brass",
+   "M_PaintGreen",
+   "M_PaintWhite",
+   "M_Emissive"
+  ],
+  "parts": [
+   {
+    "name": "Bulb",
+    "origin": [
+     0.0,
+     0.0,
+     -0.705
+    ],
+    "note": "emissive bulb, origin bulb centre"
+   }
+  ],
+  "anchors": {
+   "light": [
+    0,
+    0,
+    -0.72
+   ]
+  },
+  "note": "origin at ceiling attachment, hangs toward -Z; shade rim at z=-0.725"
+ },
+ {
+  "name": "gate",
+  "file": "Props/gate.fbx",
+  "group": "Props",
+  "size": [
+   3.55,
+   0.3,
+   2.77
+  ],
+  "bbox_min": [
+   -1.775,
+   -0.15,
+   0.0
+  ],
+  "bbox_max": [
+   1.775,
+   0.15,
+   2.77
+  ],
+  "tris": 4220,
+  "materials": [
+   "M_WoodWeathered",
+   "M_SteelDark"
+  ],
+  "parts": [
+   {
+    "name": "Bar",
+    "origin": [
+     0.0,
+     -0.082,
+     1.1
+    ],
+    "note": "2.7 m crossbar resting in 4 brackets on the -Y face; lift along Z (0.08) then pull toward -Y to remove"
+   },
+   {
+    "name": "LeafL",
+    "origin": [
+     -1.5,
+     0.0,
+     0.0
+    ],
+    "note": "spans x -1.5..0, hinge at x=-1.5 (origin, ground level), vertical axis"
+   },
+   {
+    "name": "LeafR",
+    "origin": [
+     1.5,
+     0.0,
+     0.0
+    ],
+    "note": "spans x 0..1.5, hinge at x=+1.5"
+   }
+  ],
+  "anchors": {
+   "padlock": [
+    0.03,
+    -0.07,
+    1.35
+   ],
+   "chain": [
+    0,
+    -0.05,
+    0.9
+   ],
+   "codelock": [
+    0,
+    -0.045,
+    1.6
+   ],
+   "bar": [
+    0,
+    -0.082,
+    1.1
+   ]
+  },
+  "note": "closed pose; posts at x=+-1.625; -Y face carries bar, brackets, strap hinges and hasp (yard side); braces on +Y; clear opening 3.0 m; leaf top z~2.35"
+ },
+ {
+  "name": "fence",
+  "file": "Props/fence.fbx",
+  "group": "Props",
+  "size": [
+   3.0004,
+   0.3096,
+   2.2657
+  ],
+  "bbox_min": [
+   -1.5002,
+   -0.1486,
+   0.0
+  ],
+  "bbox_max": [
+   1.5002,
+   0.161,
+   2.2657
+  ],
+  "tris": 2124,
+  "materials": [
+   "M_WoodWeathered",
+   "M_Rust"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "3.00 m section along X, planks face -Y, rails and 2 posts on +Y; barbed wire strand leans toward -Y at z~2.25; plank bottoms 4 cm above ground"
+ },
+ {
+  "name": "well",
+  "file": "Props/well.fbx",
+  "group": "Props",
+  "size": [
+   2.19,
+   1.6517,
+   2.89
+  ],
+  "bbox_min": [
+   -0.99,
+   -0.8236,
+   -0.8
+  ],
+  "bbox_max": [
+   1.2,
+   0.8281,
+   2.09
+  ],
+  "tris": 4356,
+  "materials": [
+   "M_Stone",
+   "M_WoodWeathered",
+   "M_SteelDark",
+   "M_WaterDark",
+   "M_Rope"
+  ],
+  "parts": [
+   {
+    "name": "Bucket",
+    "origin": [
+     0.0,
+     0.0,
+     1.13
+    ],
+    "note": "origin at bail top (z=1.13); bucket rim at z=0.95"
+   },
+   {
+    "name": "Roller",
+    "origin": [
+     0.0,
+     0.0,
+     1.35
+    ],
+    "note": "drum + crank, origin on its axle (axis along X, z=1.35); crank handle on +X side"
+   },
+   {
+    "name": "Rope",
+    "origin": [
+     0.0,
+     0.0,
+     1.272
+    ],
+    "note": "short hanging rope from the drum (origin at its top end) down to the bucket bail; scale along Z when lowering the bucket"
+   }
+  ],
+  "anchors": {
+   "water": [
+    0,
+    0,
+    -0.75
+   ],
+   "crank": [
+    1.13,
+    0,
+    1.1
+   ],
+   "bucket_inside": [
+    0,
+    0,
+    0.72
+   ]
+  },
+  "note": "stone ring outer d~1.52, rim z~0.875; shaft continues below ground to z=-0.80 with water disc at z=-0.75 (needs a hole or hidden ground inside r=0.53)"
+ },
+ {
+  "name": "motorboat",
+  "file": "Props/motorboat.fbx",
+  "group": "Props",
+  "size": [
+   1.48,
+   4.2307,
+   1.1355
+  ],
+  "bbox_min": [
+   -0.74,
+   -1.9857,
+   -0.285
+  ],
+  "bbox_max": [
+   0.74,
+   2.245,
+   0.8505
+  ],
+  "tris": 5388,
+  "materials": [
+   "M_PaintWhite",
+   "M_WoodWeathered",
+   "M_PaintRed",
+   "M_Steel",
+   "M_PaintBlack",
+   "M_PaintGreen",
+   "M_SteelDark",
+   "M_Rope",
+   "M_RubberBlack"
+  ],
+  "parts": [
+   {
+    "name": "Outboard",
+    "origin": [
+     0.0,
+     1.9,
+     0.5
+    ],
+    "note": "origin at the transom clamp (top centre of transom); steer by rotating about Z; leg and propeller reach z=-0.29 (below keel)"
+   }
+  ],
+  "anchors": {
+   "plug": [
+    -0.137,
+    2.03,
+    0.68
+   ],
+   "fuel": [
+    0.06,
+    2.12,
+    0.822
+   ],
+   "starter": [
+    0,
+    1.895,
+    0.825
+   ],
+   "seat": [
+    0,
+    1.63,
+    1.22
+   ],
+   "tiller": [
+    0,
+    1.5,
+    0.656
+   ],
+   "bow": [
+    0,
+    -1.92,
+    0.6
+   ]
+  },
+  "note": "bow toward -Y, transom at y=+1.9; origin keel bottom centre; thwart tops z=0.33; floorboards z=0.086; spark-plug socket (empty) on the -X side of the cowl; hull 3.8 x 1.45"
+ },
+ {
+  "name": "sea_gate",
+  "file": "Props/sea_gate.fbx",
+  "group": "Props",
+  "size": [
+   3.51,
+   0.0472,
+   2.8945
+  ],
+  "bbox_min": [
+   -1.755,
+   -0.0322,
+   0.0
+  ],
+  "bbox_max": [
+   1.755,
+   0.015,
+   2.8945
+  ],
+  "tris": 2620,
+  "materials": [
+   "M_Rust",
+   "M_SteelDark"
+  ],
+  "parts": [],
+  "anchors": {
+   "lift_eye_l": [
+    -1.2,
+    0,
+    2.88
+   ],
+   "lift_eye_r": [
+    1.2,
+    0,
+    2.88
+   ]
+  },
+  "note": "vertical-lift grille 3.40 x 2.80, origin bottom centre, bars in the XZ plane; guide rollers stick out to x=+-1.755; raise along +Z"
+ },
+ {
+  "name": "lighthouse",
+  "file": "Props/lighthouse.fbx",
+  "group": "Props",
+  "size": [
+   5.56,
+   6.33,
+   19.0
+  ],
+  "bbox_min": [
+   -2.78,
+   -3.55,
+   0.0
+  ],
+  "bbox_max": [
+   2.78,
+   2.78,
+   19.0
+  ],
+  "tris": 2996,
+  "materials": [
+   "M_Stone",
+   "M_PaintWhite",
+   "M_PaintRed",
+   "M_SteelDark",
+   "M_Glass",
+   "M_Emissive"
+  ],
+  "parts": [
+   {
+    "name": "Lamp",
+    "origin": [
+     0.0,
+     0.0,
+     16.9
+    ],
+    "note": "emissive lamp drum inside the lantern room, origin its centre; rotate about Z for a beam"
+   }
+  ],
+  "anchors": {
+   "door": [
+    0,
+    -2.5671,
+    1.6
+   ],
+   "lamp": [
+    0,
+    0,
+    16.9
+   ],
+   "gallery": [
+    0,
+    -1.9,
+    15.75
+   ]
+  },
+  "note": "exterior only; door + 3 windows on -Y; base d=5.56 (stone plinth), shaft d 5.2 -> 3.4 at gallery (z=15.5-15.75), top z=19.0; red band z 7.0-10.5"
+ },
+ {
+  "name": "boathouse_winch",
+  "file": "Props/boathouse_winch.fbx",
+  "group": "Props",
+  "size": [
+   0.87,
+   0.24,
+   0.4774
+  ],
+  "bbox_min": [
+   -0.33,
+   -0.24,
+   -0.2774
+  ],
+  "bbox_max": [
+   0.54,
+   0.0,
+   0.2
+  ],
+  "tris": 2754,
+  "materials": [
+   "M_SteelDark",
+   "M_Steel",
+   "M_PaintGreen",
+   "M_Brass",
+   "M_PaintBlack",
+   "M_Glass",
+   "M_PaintRed"
+  ],
+  "parts": [
+   {
+    "name": "Button",
+    "origin": [
+     0.48,
+     -0.07,
+     0.03
+    ],
+    "note": "red mushroom button, origin at its base; press = move +Y by 0.012"
+   }
+  ],
+  "anchors": {
+   "cable_exit": [
+    0.12,
+    -0.2,
+    0.0
+   ],
+   "drum": [
+    0.12,
+    -0.12,
+    0
+   ],
+   "button": [
+    0.48,
+    -0.106,
+    0.03
+   ]
+  },
+  "note": "wall-mounted, back on wall plane y=0, origin at the winch backplate centre; motor (green) on -X, cable drum (axis X) in the middle, push-button box at x=+0.48 linked by conduit"
+ },
+ {
+  "name": "picture_frame",
+  "file": "Props/picture_frame.fbx",
+  "group": "Props",
+  "size": [
+   0.6,
+   0.035,
+   0.8
+  ],
+  "bbox_min": [
+   -0.3,
+   -0.035,
+   -0.4
+  ],
+  "bbox_max": [
+   0.3,
+   0.0,
+   0.4
+  ],
+  "tris": 86,
+  "materials": [
+   "M_WoodDark",
+   "M_PaintBlack",
+   "M_Paper"
+  ],
+  "parts": [
+   {
+    "name": "Canvas",
+    "origin": [
+     0.0,
+     -0.01,
+     0.0
+    ],
+    "note": "single quad 0.49 x 0.69 facing -Y, UV 0-1 (u toward +X, v up)"
+   }
+  ],
+  "anchors": {},
+  "note": "origin back centre on wall plane y=0; outer 0.60 x 0.80, depth 0.035"
+ },
+ {
+  "name": "memorial",
+  "file": "Props/memorial.fbx",
+  "group": "Props",
+  "size": [
+   0.5084,
+   0.4312,
+   0.9794
+  ],
+  "bbox_min": [
+   -0.2542,
+   -0.2684,
+   0.0
+  ],
+  "bbox_max": [
+   0.2542,
+   0.1627,
+   0.9794
+  ],
+  "tris": 472,
+  "materials": [
+   "M_Stone",
+   "M_WoodWeathered",
+   "M_Rust",
+   "M_Paper",
+   "M_PaintBlack"
+  ],
+  "parts": [],
+  "anchors": {
+   "locket": [
+    0,
+    -0.03,
+    0.64
+   ],
+   "locket_shelf": [
+    0.04,
+    -0.19,
+    0.153
+   ],
+   "candle": [
+    -0.05,
+    -0.19,
+    0.205
+   ]
+  },
+  "note": "three-bar wooden grave cross with small gable boards on a stone base; little stone shelf in front (-Y) with a candle stub; nail on the post front for hanging the locket; top z~0.98"
+ },
+ {
+  "name": "baluster",
+  "file": "Props/baluster.fbx",
+  "group": "Props",
+  "size": [
+   0.05,
+   0.0476,
+   0.9
+  ],
+  "bbox_min": [
+   -0.025,
+   -0.0238,
+   0.0
+  ],
+  "bbox_max": [
+   0.025,
+   0.0238,
+   0.9
+  ],
+  "tris": 308,
+  "materials": [
+   "M_WoodDark"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "turned spindle, square 45 mm blocks at both ends, origin bottom centre, height 0.90"
+ },
+ {
+  "name": "newel_post",
+  "file": "Props/newel_post.fbx",
+  "group": "Props",
+  "size": [
+   0.15,
+   0.15,
+   1.15
+  ],
+  "bbox_min": [
+   -0.075,
+   -0.075,
+   0.0
+  ],
+  "bbox_max": [
+   0.075,
+   0.075,
+   1.15
+  ],
+  "tris": 512,
+  "materials": [
+   "M_WoodDark"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "0.12 square post with turned waist and ball cap, origin bottom centre, height 1.15"
+ },
+ {
+  "name": "curtain",
+  "file": "Props/curtain.fbx",
+  "group": "Props",
+  "size": [
+   0.62,
+   0.092,
+   1.5318
+  ],
+  "bbox_min": [
+   -0.31,
+   -0.046,
+   -1.5
+  ],
+  "bbox_max": [
+   0.31,
+   0.046,
+   0.0318
+  ],
+  "tris": 1868,
+  "materials": [
+   "M_Fabric",
+   "M_WoodDark",
+   "M_Brass"
+  ],
+  "parts": [],
+  "anchors": {},
+  "note": "origin top centre of the cloth, hangs toward -Z (ragged hem ~1.35-1.50 m); double-sided cloth; short rod + rings sit just above the origin"
+ },
+ {
+  "name": "fire_grate",
+  "file": "Props/fire_grate.fbx",
+  "group": "Props",
+  "size": [
+   0.6168,
+   0.3134,
+   0.36
+  ],
+  "bbox_min": [
+   -0.3084,
+   -0.1609,
+   0.0
+  ],
+  "bbox_max": [
+   0.3084,
+   0.1525,
+   0.36
+  ],
+  "tris": 1320,
+  "materials": [
+   "M_SteelDark",
+   "M_WoodDark",
+   "M_Emissive"
+  ],
+  "parts": [
+   {
+    "name": "Embers",
+    "origin": [
+     0.0,
+     0.0,
+     0.14
+    ],
+    "note": "emissive ember lumps under/between the logs"
+   }
+  ],
+  "anchors": {
+   "fire": [
+    0,
+    0,
+    0.22
+   ]
+  },
+  "note": "iron fire basket 0.60 wide, front at -Y, back plate at +Y; origin floor centre"
+ }
+]
