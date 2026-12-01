@@ -1,0 +1,531 @@
+[
+  {
+    "role": "wood_floor_dark",
+    "polyhaven_id": "dark_wooden_planks",
+    "name": "Dark Wooden Planks",
+    "resolution": "2k",
+    "size_m": [
+      2.0,
+      2.0
+    ],
+    "folder": "Assets/Art/Textures/wood_floor_dark",
+    "maps": {
+      "diff": "wood_floor_dark/wood_floor_dark_diff.jpg",
+      "nor": "wood_floor_dark/wood_floor_dark_nor.jpg",
+      "arm": "wood_floor_dark/wood_floor_dark_arm.jpg"
+    },
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/dark_wooden_planks"
+  },
+  {
+    "role": "wood_floor_worn",
+    "polyhaven_id": "worn_planks",
+    "name": "Worn Planks",
+    "resolution": "2k",
+    "size_m": [
+      1.4,
+      1.4
+    ],
+    "folder": "Assets/Art/Textures/wood_floor_worn",
+    "maps": {
+      "diff": "wood_floor_worn/wood_floor_worn_diff.jpg",
+      "nor": "wood_floor_worn/wood_floor_worn_nor.jpg",
+      "arm": "wood_floor_worn/wood_floor_worn_arm.jpg"
+    },
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/worn_planks"
+  },
+  {
+    "role": "plaster_damp",
+    "polyhaven_id": "grey_plaster",
+    "name": "Grey Plaster",
+    "resolution": "2k",
+    "size_m": [
+      1.0,
+      1.0
+    ],
+    "folder": "Assets/Art/Textures/plaster_damp",
+    "maps": {
+      "diff": "plaster_damp/plaster_damp_diff.jpg",
+      "nor": "plaster_damp/plaster_damp_nor.jpg",
+      "arm": "plaster_damp/plaster_damp_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/grey_plaster"
+  },
+  {
+    "role": "plaster_peeling",
+    "polyhaven_id": "damaged_plaster",
+    "name": "Damaged Plaster",
+    "resolution": "2k",
+    "size_m": [
+      1.85,
+      1.85
+    ],
+    "folder": "Assets/Art/Textures/plaster_peeling",
+    "maps": {
+      "diff": "plaster_peeling/plaster_peeling_diff.jpg",
+      "nor": "plaster_peeling/plaster_peeling_nor.jpg",
+      "arm": "plaster_peeling/plaster_peeling_arm.jpg"
+    },
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/damaged_plaster"
+  },
+  {
+    "role": "wallpaper_old",
+    "polyhaven_id": "decrepit_wallpaper",
+    "name": "Decrepit Wallpaper",
+    "resolution": "2k",
+    "size_m": [
+      2.5,
+      2.5
+    ],
+    "folder": "Assets/Art/Textures/wallpaper_old",
+    "maps": {
+      "diff": "wallpaper_old/wallpaper_old_diff.jpg",
+      "nor": "wallpaper_old/wallpaper_old_nor.jpg",
+      "arm": "wallpaper_old/wallpaper_old_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/decrepit_wallpaper"
+  },
+  {
+    "role": "wood_wall_planks",
+    "polyhaven_id": "weathered_brown_planks",
+    "name": "Weathered Brown Planks",
+    "resolution": "2k",
+    "size_m": [
+      1.8,
+      1.8
+    ],
+    "folder": "Assets/Art/Textures/wood_wall_planks",
+    "maps": {
+      "diff": "wood_wall_planks/wood_wall_planks_diff.jpg",
+      "nor": "wood_wall_planks/wood_wall_planks_nor.jpg",
+      "arm": "wood_wall_planks/wood_wall_planks_arm.jpg"
+    },
+    "authors": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/weathered_brown_planks"
+  },
+  {
+    "role": "ceiling_old",
+    "polyhaven_id": "white_plaster_02",
+    "name": "White Plaster 02",
+    "resolution": "2k",
+    "size_m": [
+      1.0,
+      1.0
+    ],
+    "folder": "Assets/Art/Textures/ceiling_old",
+    "maps": {
+      "diff": "ceiling_old/ceiling_old_diff.jpg",
+      "nor": "ceiling_old/ceiling_old_nor.jpg",
+      "arm": "ceiling_old/ceiling_old_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/white_plaster_02"
+  },
+  {
+    "role": "stone_wall_cellar",
+    "polyhaven_id": "mossy_stone_wall",
+    "name": "Mossy Stone Wall",
+    "resolution": "2k",
+    "size_m": [
+      2.0,
+      2.0
+    ],
+    "folder": "Assets/Art/Textures/stone_wall_cellar",
+    "maps": {
+      "diff": "stone_wall_cellar/stone_wall_cellar_diff.jpg",
+      "nor": "stone_wall_cellar/stone_wall_cellar_nor.jpg",
+      "arm": "stone_wall_cellar/stone_wall_cellar_arm.jpg"
+    },
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/mossy_stone_wall"
+  },
+  {
+    "role": "concrete_floor_dirty",
+    "polyhaven_id": "concrete_floor_damaged_01",
+    "name": "Concrete Floor Damaged 01",
+    "resolution": "2k",
+    "size_m": [
+      5.0,
+      5.0
+    ],
+    "folder": "Assets/Art/Textures/concrete_floor_dirty",
+    "maps": {
+      "diff": "concrete_floor_dirty/concrete_floor_dirty_diff.jpg",
+      "nor": "concrete_floor_dirty/concrete_floor_dirty_nor.jpg",
+      "arm": "concrete_floor_dirty/concrete_floor_dirty_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/concrete_floor_damaged_01"
+  },
+  {
+    "role": "tiles_old",
+    "polyhaven_id": "floor_tiles_09",
+    "name": "Floor Tiles 09",
+    "resolution": "2k",
+    "size_m": [
+      2.0,
+      2.0
+    ],
+    "folder": "Assets/Art/Textures/tiles_old",
+    "maps": {
+      "diff": "tiles_old/tiles_old_diff.jpg",
+      "nor": "tiles_old/tiles_old_nor.jpg",
+      "arm": "tiles_old/tiles_old_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/floor_tiles_09"
+  },
+  {
+    "role": "brick_old",
+    "polyhaven_id": "red_brick_03",
+    "name": "Red Brick 03",
+    "resolution": "2k",
+    "size_m": [
+      1.0,
+      1.0
+    ],
+    "folder": "Assets/Art/Textures/brick_old",
+    "maps": {
+      "diff": "brick_old/brick_old_diff.jpg",
+      "nor": "brick_old/brick_old_nor.jpg",
+      "arm": "brick_old/brick_old_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/red_brick_03"
+  },
+  {
+    "role": "rock_cliff",
+    "polyhaven_id": "dark_rock_02",
+    "name": "Dark Rock 02",
+    "resolution": "2k",
+    "size_m": [
+      2.001,
+      2.001
+    ],
+    "folder": "Assets/Art/Textures/rock_cliff",
+    "maps": {
+      "diff": "rock_cliff/rock_cliff_diff.jpg",
+      "nor": "rock_cliff/rock_cliff_nor.jpg",
+      "arm": "rock_cliff/rock_cliff_arm.jpg"
+    },
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/dark_rock_02"
+  },
+  {
+    "role": "ground_mud",
+    "polyhaven_id": "mud_forest",
+    "name": "Mud Forest",
+    "resolution": "2k",
+    "size_m": [
+      2.35,
+      2.35
+    ],
+    "folder": "Assets/Art/Textures/ground_mud",
+    "maps": {
+      "diff": "ground_mud/ground_mud_diff.jpg",
+      "nor": "ground_mud/ground_mud_nor.jpg",
+      "arm": "ground_mud/ground_mud_arm.jpg"
+    },
+    "authors": [
+      "eye-candy.xyz"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/mud_forest"
+  },
+  {
+    "role": "gravel_dark",
+    "polyhaven_id": "gravel_stones",
+    "name": "Gravel Stones",
+    "resolution": "2k",
+    "size_m": [
+      2.0,
+      2.0
+    ],
+    "folder": "Assets/Art/Textures/gravel_dark",
+    "maps": {
+      "diff": "gravel_dark/gravel_dark_diff.jpg",
+      "nor": "gravel_dark/gravel_dark_nor.jpg",
+      "arm": "gravel_dark/gravel_dark_arm.jpg"
+    },
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/gravel_stones"
+  },
+  {
+    "role": "metal_rusty",
+    "polyhaven_id": "rusty_metal_05",
+    "name": "Rusty Metal 05",
+    "resolution": "1k",
+    "size_m": [
+      1.25,
+      1.25
+    ],
+    "folder": "Assets/Art/Textures/metal_rusty",
+    "maps": {
+      "diff": "metal_rusty/metal_rusty_diff.jpg",
+      "nor": "metal_rusty/metal_rusty_nor.jpg",
+      "arm": "metal_rusty/metal_rusty_arm.jpg"
+    },
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/rusty_metal_05"
+  },
+  {
+    "role": "metal_painted_worn",
+    "polyhaven_id": "green_metal_rust",
+    "name": "Green Metal Rust",
+    "resolution": "1k",
+    "size_m": [
+      1.0,
+      1.0
+    ],
+    "folder": "Assets/Art/Textures/metal_painted_worn",
+    "maps": {
+      "diff": "metal_painted_worn/metal_painted_worn_diff.jpg",
+      "nor": "metal_painted_worn/metal_painted_worn_nor.jpg",
+      "arm": "metal_painted_worn/metal_painted_worn_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/green_metal_rust"
+  },
+  {
+    "role": "metal_corrugated",
+    "polyhaven_id": "rusty_corrugated_iron",
+    "name": "Rusty Corrugated Iron",
+    "resolution": "1k",
+    "size_m": [
+      2.0,
+      2.0
+    ],
+    "folder": "Assets/Art/Textures/metal_corrugated",
+    "maps": {
+      "diff": "metal_corrugated/metal_corrugated_diff.jpg",
+      "nor": "metal_corrugated/metal_corrugated_nor.jpg",
+      "arm": "metal_corrugated/metal_corrugated_arm.jpg"
+    },
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/rusty_corrugated_iron"
+  },
+  {
+    "role": "wood_weathered",
+    "polyhaven_id": "wood_planks_grey",
+    "name": "Wood Planks Grey",
+    "resolution": "1k",
+    "size_m": [
+      1.5,
+      1.5
+    ],
+    "folder": "Assets/Art/Textures/wood_weathered",
+    "maps": {
+      "diff": "wood_weathered/wood_weathered_diff.jpg",
+      "nor": "wood_weathered/wood_weathered_nor.jpg",
+      "arm": "wood_weathered/wood_weathered_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wood_planks_grey"
+  },
+  {
+    "role": "wood_furniture",
+    "polyhaven_id": "wood_table_worn",
+    "name": "Wood Table Worn",
+    "resolution": "1k",
+    "size_m": [
+      0.55,
+      0.55
+    ],
+    "folder": "Assets/Art/Textures/wood_furniture",
+    "maps": {
+      "diff": "wood_furniture/wood_furniture_diff.jpg",
+      "nor": "wood_furniture/wood_furniture_nor.jpg",
+      "arm": "wood_furniture/wood_furniture_arm.jpg"
+    },
+    "authors": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wood_table_worn"
+  },
+  {
+    "role": "fabric_linen",
+    "polyhaven_id": "hessian_380",
+    "name": "Hessian 380",
+    "resolution": "1k",
+    "size_m": [
+      0.274,
+      0.274
+    ],
+    "folder": "Assets/Art/Textures/fabric_linen",
+    "maps": {
+      "diff": "fabric_linen/fabric_linen_diff.jpg",
+      "nor": "fabric_linen/fabric_linen_nor.jpg",
+      "arm": "fabric_linen/fabric_linen_arm.jpg"
+    },
+    "authors": [
+      "Rico Cilliers",
+      "colormass"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/hessian_380"
+  },
+  {
+    "role": "fabric_wool",
+    "polyhaven_id": "wool_boucle",
+    "name": "Wool Boucle",
+    "resolution": "1k",
+    "size_m": [
+      0.315,
+      0.39
+    ],
+    "folder": "Assets/Art/Textures/fabric_wool",
+    "maps": {
+      "diff": "fabric_wool/fabric_wool_diff.jpg",
+      "nor": "fabric_wool/fabric_wool_nor.jpg",
+      "arm": "fabric_wool/fabric_wool_arm.jpg"
+    },
+    "authors": [
+      "Rico Cilliers",
+      "colormass"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wool_boucle"
+  },
+  {
+    "role": "roof_slate",
+    "polyhaven_id": "roof_slates_03",
+    "name": "Roof Slates 03",
+    "resolution": "1k",
+    "size_m": [
+      3.0,
+      3.0
+    ],
+    "folder": "Assets/Art/Textures/roof_slate",
+    "maps": {
+      "diff": "roof_slate/roof_slate_diff.jpg",
+      "nor": "roof_slate/roof_slate_nor.jpg",
+      "arm": "roof_slate/roof_slate_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/roof_slates_03"
+  },
+  {
+    "role": "whitewash_wall",
+    "polyhaven_id": "white_rough_plaster",
+    "name": "White Rough Plaster",
+    "resolution": "1k",
+    "size_m": [
+      1.0,
+      1.0
+    ],
+    "folder": "Assets/Art/Textures/whitewash_wall",
+    "maps": {
+      "diff": "whitewash_wall/whitewash_wall_diff.jpg",
+      "nor": "whitewash_wall/whitewash_wall_nor.jpg",
+      "arm": "whitewash_wall/whitewash_wall_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/white_rough_plaster"
+  },
+  {
+    "role": "leather_old",
+    "polyhaven_id": "brown_leather",
+    "name": "Brown Leather",
+    "resolution": "1k",
+    "size_m": [
+      0.4,
+      0.4
+    ],
+    "folder": "Assets/Art/Textures/leather_old",
+    "maps": {
+      "diff": "leather_old/leather_old_diff.jpg",
+      "nor": "leather_old/leather_old_nor.jpg",
+      "arm": "leather_old/leather_old_arm.jpg"
+    },
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/brown_leather"
+  },
+  {
+    "role": "carpet_old",
+    "polyhaven_id": "dirty_carpet",
+    "name": "Dirty Carpet",
+    "resolution": "1k",
+    "size_m": [
+      0.6,
+      0.6
+    ],
+    "folder": "Assets/Art/Textures/carpet_old",
+    "maps": {
+      "diff": "carpet_old/carpet_old_diff.jpg",
+      "nor": "carpet_old/carpet_old_nor.jpg",
+      "arm": "carpet_old/carpet_old_arm.jpg"
+    },
+    "authors": [
+      "Rohit Seervi"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/dirty_carpet"
+  }
+]
