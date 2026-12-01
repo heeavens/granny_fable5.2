@@ -1,0 +1,67 @@
+[
+  {
+    "file": "sky_night.hdr",
+    "unity_path": "Assets/Art/HDRI/sky_night.hdr",
+    "polyhaven_id": "kloppenheim_07_puresky",
+    "name": "Kloppenheim 07 (Pure Sky)",
+    "resolution": "2k",
+    "format": "hdr",
+    "use": "Overcast moonlit night sky, pure sky (no ground); main gameplay night sky",
+    "categories": [
+      "outdoor",
+      "skies",
+      "nature",
+      "night",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "artificial light",
+      "pure skies"
+    ],
+    "tags": [
+      "pure skies"
+    ],
+    "evs_cap": 22,
+    "whitebalance": 3776,
+    "date_taken": 1572811560,
+    "bytes": 5003360,
+    "authors": [
+      "Greg Zaal",
+      "Jarod Guest"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/kloppenheim_07_puresky"
+  },
+  {
+    "file": "sky_dawn.hdr",
+    "unity_path": "Assets/Art/HDRI/sky_dawn.hdr",
+    "polyhaven_id": "kloppenheim_01_puresky",
+    "name": "Kloppenheim 01 (Pure Sky)",
+    "resolution": "2k",
+    "format": "hdr",
+    "use": "Dim overcast dawn sky with low sun glow on the horizon, pure sky; escape ending",
+    "categories": [
+      "outdoor",
+      "skies",
+      "nature",
+      "sunrise-sunset",
+      "overcast",
+      "low contrast",
+      "natural light",
+      "pure skies"
+    ],
+    "tags": [
+      "pure skies"
+    ],
+    "evs_cap": 8,
+    "whitebalance": null,
+    "date_taken": 1572627540,
+    "bytes": 3187954,
+    "authors": [
+      "Greg Zaal",
+      "Jarod Guest"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/kloppenheim_01_puresky"
+  }
+]
