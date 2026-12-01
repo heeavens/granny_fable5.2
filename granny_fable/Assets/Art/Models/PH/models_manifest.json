@@ -1,0 +1,1978 @@
+[
+  {
+    "id": "dining_table",
+    "name": "Dining Table",
+    "need": "old wooden dining table (with checked cloth)",
+    "categories": [
+      "collection: project_lighthouse",
+      "furniture",
+      "table"
+    ],
+    "tags": [
+      "old",
+      "scratched",
+      "cloth-covered",
+      "rectangular",
+      "checkered-tablecloth",
+      "tapered-legs",
+      "worn"
+    ],
+    "fbx": "dining_table/dining_table_1k.fbx",
+    "textures": [
+      "dining_table/textures/dining_table_diff_1k.jpg",
+      "dining_table/textures/dining_table_nor_gl_1k.exr",
+      "dining_table/textures/dining_table_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/dining_table",
+    "resolution": "1k",
+    "dimensions_m": [
+      2.256,
+      1.39,
+      0.877
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 1048,
+    "bytes": 3168796,
+    "authors": [
+      "Aron \u0141yczek"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/dining_table"
+  },
+  {
+    "id": "round_wooden_table_01",
+    "name": "Round Wooden Table 01",
+    "need": "small side/coffee table (dark round pedestal table)",
+    "categories": [
+      "furniture",
+      "table"
+    ],
+    "tags": [
+      "vintage",
+      "wooden",
+      "wood",
+      "polish",
+      "circle",
+      "dark",
+      "old"
+    ],
+    "fbx": "round_wooden_table_01/round_wooden_table_01_1k.fbx",
+    "textures": [
+      "round_wooden_table_01/textures/round_wooden_table_01_diff_1k.jpg",
+      "round_wooden_table_01/textures/round_wooden_table_01_metal_1k.exr",
+      "round_wooden_table_01/textures/round_wooden_table_01_nor_gl_1k.exr",
+      "round_wooden_table_01/textures/round_wooden_table_01_rough_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/round_wooden_table_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.399,
+      1.399,
+      1.005
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 8640,
+    "bytes": 1020909,
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/round_wooden_table_01"
+  },
+  {
+    "id": "painted_wooden_chair_02",
+    "name": "Painted Wooden Chair 02",
+    "need": "old wooden chair A (worn blue-grey paint, ladder back)",
+    "categories": [
+      "furniture",
+      "seating"
+    ],
+    "tags": [
+      "old",
+      "wooden",
+      "vintage",
+      "antique",
+      "farmhouse",
+      "seat",
+      "dining",
+      "chair"
+    ],
+    "fbx": "painted_wooden_chair_02/painted_wooden_chair_02_1k.fbx",
+    "textures": [
+      "painted_wooden_chair_02/textures/painted_wooden_chair_02_diff_1k.jpg",
+      "painted_wooden_chair_02/textures/painted_wooden_chair_02_nor_gl_1k.exr",
+      "painted_wooden_chair_02/textures/painted_wooden_chair_02_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/painted_wooden_chair_02",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.639,
+      0.662,
+      1.264
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 1246,
+    "bytes": 3506568,
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/painted_wooden_chair_02"
+  },
+  {
+    "id": "painted_wooden_chair_01",
+    "name": "Painted Wooden Chair 01",
+    "need": "old wooden chair B (white painted farmhouse chair)",
+    "categories": [
+      "furniture",
+      "seating"
+    ],
+    "tags": [
+      "chair",
+      "wood",
+      "painted",
+      "farmhouse",
+      "dining",
+      "diner",
+      "american",
+      "kitchen"
+    ],
+    "fbx": "painted_wooden_chair_01/painted_wooden_chair_01_1k.fbx",
+    "textures": [
+      "painted_wooden_chair_01/textures/painted_wooden_chair_01_diff_1k.jpg",
+      "painted_wooden_chair_01/textures/painted_wooden_chair_01_metal_1k.exr",
+      "painted_wooden_chair_01/textures/painted_wooden_chair_01_nor_gl_1k.exr",
+      "painted_wooden_chair_01/textures/painted_wooden_chair_01_rough_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/painted_wooden_chair_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.432,
+      0.54,
+      0.956
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 724,
+    "bytes": 1348690,
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/painted_wooden_chair_01"
+  },
+  {
+    "id": "wooden_stool_01",
+    "name": "Wooden Stool 01",
+    "need": "stool",
+    "categories": [
+      "seating",
+      "furniture",
+      "collection: the_shed"
+    ],
+    "tags": [
+      "old",
+      "worn",
+      "dirty",
+      "workshop",
+      "outdoor",
+      "stool",
+      "woodwork",
+      "shop"
+    ],
+    "fbx": "wooden_stool_01/wooden_stool_01_1k.fbx",
+    "textures": [
+      "wooden_stool_01/textures/wooden_stool_01_diff_1k.jpg",
+      "wooden_stool_01/textures/wooden_stool_01_nor_gl_1k.exr",
+      "wooden_stool_01/textures/wooden_stool_01_rough_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_stool_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.425,
+      0.442,
+      0.437
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 10946,
+    "bytes": 2769132,
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_stool_01"
+  },
+  {
+    "id": "painted_wooden_bench",
+    "name": "Painted Wooden Bench",
+    "need": "bench",
+    "categories": [
+      "furniture",
+      "seating"
+    ],
+    "tags": [
+      "vintage",
+      "old",
+      "wooden",
+      "worn",
+      "antique",
+      "farmhouse",
+      "aged",
+      "rustic",
+      "small",
+      "seat",
+      "stool"
+    ],
+    "fbx": "painted_wooden_bench/painted_wooden_bench_1k.fbx",
+    "textures": [
+      "painted_wooden_bench/textures/painted_wooden_bench_diff_1k.jpg",
+      "painted_wooden_bench/textures/painted_wooden_bench_nor_gl_1k.exr",
+      "painted_wooden_bench/textures/painted_wooden_bench_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/painted_wooden_bench",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.165,
+      0.497,
+      0.889
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 630,
+    "bytes": 3007766,
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/painted_wooden_bench"
+  },
+  {
+    "id": "ArmChair_01",
+    "name": "Arm Chair 01",
+    "need": "worn armchair",
+    "categories": [
+      "furniture",
+      "seating"
+    ],
+    "tags": [
+      "gothic",
+      "vintage",
+      "chair",
+      "furniture",
+      "victorian",
+      "couch",
+      "wood",
+      "varnished",
+      "classic"
+    ],
+    "fbx": "ArmChair_01/ArmChair_01_1k.fbx",
+    "textures": [
+      "ArmChair_01/textures/Armchair_01_diff_1k.jpg",
+      "ArmChair_01/textures/Armchair_01_metallic_1k.exr",
+      "ArmChair_01/textures/Armchair_01_nor_gl_1k.exr",
+      "ArmChair_01/textures/Armchair_01_roughness_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/ArmChair_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.848,
+      0.766,
+      1.065
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 5626,
+    "bytes": 2610290,
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/ArmChair_01"
+  },
+  {
+    "id": "sofa_03",
+    "name": "Sofa 03",
+    "need": "sofa",
+    "categories": [
+      "furniture",
+      "seating"
+    ],
+    "tags": [
+      "vintage",
+      "chair",
+      "couch",
+      "seat",
+      "fancy",
+      "mansion",
+      "manor",
+      "victorian",
+      "antique",
+      "leather"
+    ],
+    "fbx": "sofa_03/sofa_03_1k.fbx",
+    "textures": [
+      "sofa_03/textures/sofa_03_diff_1k.jpg",
+      "sofa_03/textures/sofa_03_nor_gl_1k.exr",
+      "sofa_03/textures/sofa_03_opacity_1k.png",
+      "sofa_03/textures/sofa_03_rough_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/sofa_03",
+    "resolution": "1k",
+    "dimensions_m": [
+      2.731,
+      0.925,
+      1.118
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 8004,
+    "bytes": 1284067,
+    "authors": [
+      "Fran Calvente"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/sofa_03"
+  },
+  {
+    "id": "Rockingchair_01",
+    "name": "Rockingchair 01",
+    "need": "rocking chair",
+    "categories": [
+      "furniture",
+      "seating"
+    ],
+    "tags": [
+      "chair",
+      "vintage",
+      "prop",
+      "wood",
+      "furniture",
+      "rocking chair",
+      "rocking",
+      "decorative",
+      "curved legs",
+      "traditional",
+      "solid wood",
+      "armrest",
+      "slatted backrest",
+      "antique style"
+    ],
+    "fbx": "Rockingchair_01/Rockingchair_01_1k.fbx",
+    "textures": [
+      "Rockingchair_01/textures/Rockingchair_01_diff_1k.jpg",
+      "Rockingchair_01/textures/Rockingchair_01_metallic_1k.exr",
+      "Rockingchair_01/textures/Rockingchair_01_nor_gl_1k.exr",
+      "Rockingchair_01/textures/Rockingchair_01_roughness_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/Rockingchair_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.708,
+      0.833,
+      0.995
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 11866,
+    "bytes": 1943523,
+    "authors": [
+      "Jorge Camacho"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/Rockingchair_01"
+  },
+  {
+    "id": "wooden_bookshelf_worn",
+    "name": "Wooden Bookshelf Worn",
+    "need": "bookshelf/shelving unit",
+    "categories": [
+      "furniture",
+      "shelves",
+      "collection: the_shed"
+    ],
+    "tags": [
+      "old",
+      "wooden",
+      "wood",
+      "worn",
+      "garage",
+      "shed",
+      "rustic",
+      "antique",
+      "distressed",
+      "aged",
+      "weathered",
+      "bookcase",
+      "shelves",
+      "carpentry",
+      "vintage",
+      "storage"
+    ],
+    "fbx": "wooden_bookshelf_worn/wooden_bookshelf_worn_1k.fbx",
+    "textures": [
+      "wooden_bookshelf_worn/textures/wooden_bookshelf_worn_diff_1k.jpg",
+      "wooden_bookshelf_worn/textures/wooden_bookshelf_worn_metal_1k.exr",
+      "wooden_bookshelf_worn/textures/wooden_bookshelf_worn_nor_gl_1k.exr",
+      "wooden_bookshelf_worn/textures/wooden_bookshelf_worn_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_bookshelf_worn",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.374,
+      0.581,
+      2.063
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 10106,
+    "bytes": 4262560,
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_bookshelf_worn"
+  },
+  {
+    "id": "painted_wooden_cabinet",
+    "name": "Painted Wooden Cabinet",
+    "need": "cabinet (chipped white kitchen cupboard, static dressing)",
+    "categories": [
+      "furniture",
+      "shelves"
+    ],
+    "tags": [
+      "old",
+      "worn",
+      "antique",
+      "wooden",
+      "vintage",
+      "colonial",
+      "farmhouse",
+      "storage",
+      "aged",
+      "rustic",
+      "weathered"
+    ],
+    "fbx": "painted_wooden_cabinet/painted_wooden_cabinet_1k.fbx",
+    "textures": [
+      "painted_wooden_cabinet/textures/painted_wooden_cabinet_diff_1k.jpg",
+      "painted_wooden_cabinet/textures/painted_wooden_cabinet_metal_1k.exr",
+      "painted_wooden_cabinet/textures/painted_wooden_cabinet_nor_gl_1k.exr",
+      "painted_wooden_cabinet/textures/painted_wooden_cabinet_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/painted_wooden_cabinet",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.195,
+      0.617,
+      1.182
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 2227,
+    "bytes": 2392652,
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/painted_wooden_cabinet"
+  },
+  {
+    "id": "GothicCommode_01",
+    "name": "Gothic Commode 01",
+    "need": "chest of drawers (static dressing)",
+    "categories": [
+      "furniture",
+      "shelves"
+    ],
+    "tags": [
+      "vintage",
+      "wood",
+      "table",
+      "gothic",
+      "shelf",
+      "furniture",
+      "decorative"
+    ],
+    "fbx": "GothicCommode_01/GothicCommode_01_1k.fbx",
+    "textures": [
+      "GothicCommode_01/textures/GothicCommode_01_diff_1k.jpg",
+      "GothicCommode_01/textures/GothicCommode_01_metallic_1k.exr",
+      "GothicCommode_01/textures/GothicCommode_01_nor_gl_1k.exr",
+      "GothicCommode_01/textures/GothicCommode_01_roughness_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/GothicCommode_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.201,
+      0.581,
+      1.212
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 3897,
+    "bytes": 1439797,
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/GothicCommode_01"
+  },
+  {
+    "id": "painted_wooden_nightstand",
+    "name": "Painted Wooden Nightstand",
+    "need": "nightstand (static dressing)",
+    "categories": [
+      "furniture",
+      "table"
+    ],
+    "tags": [
+      "old",
+      "wooden",
+      "worn",
+      "vintage",
+      "antique",
+      "aged",
+      "bedside",
+      "bedroom",
+      "night",
+      "table"
+    ],
+    "fbx": "painted_wooden_nightstand/painted_wooden_nightstand_1k.fbx",
+    "textures": [
+      "painted_wooden_nightstand/textures/painted_wooden_nightstand_diff_1k.jpg",
+      "painted_wooden_nightstand/textures/painted_wooden_nightstand_nor_gl_1k.exr",
+      "painted_wooden_nightstand/textures/painted_wooden_nightstand_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/painted_wooden_nightstand",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.505,
+      0.509,
+      0.616
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 470,
+    "bytes": 3057626,
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/painted_wooden_nightstand"
+  },
+  {
+    "id": "old_bed_frame",
+    "name": "Old Bed Frame",
+    "need": "old bed (rusty iron bed frame)",
+    "categories": [
+      "collection: project_lighthouse",
+      "bed",
+      "furniture"
+    ],
+    "tags": [
+      "rusty",
+      "metal",
+      "bedroom",
+      "vintage",
+      "antique",
+      "hospital",
+      "traditional"
+    ],
+    "fbx": "old_bed_frame/old_bed_frame_1k.fbx",
+    "textures": [
+      "old_bed_frame/textures/old_bed_frame_diff_1k.jpg",
+      "old_bed_frame/textures/old_bed_frame_metal_1k.exr",
+      "old_bed_frame/textures/old_bed_frame_nor_gl_1k.exr",
+      "old_bed_frame/textures/old_bed_frame_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/old_bed_frame",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.905,
+      2.002,
+      1.201
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 49990,
+    "bytes": 4566191,
+    "authors": [
+      "Luca B"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/old_bed_frame"
+  },
+  {
+    "id": "wooden_crate_01",
+    "name": "Wooden Crate 01",
+    "need": "wooden crate A (closed chest-style crate)",
+    "categories": [
+      "containers",
+      "collection: smugglers_cove"
+    ],
+    "tags": [
+      "vintage",
+      "wood",
+      "old",
+      "wooden",
+      "fancy",
+      "colonial",
+      "chest",
+      "box",
+      "prop",
+      "antique",
+      "farmhouse",
+      "crate",
+      "maritime",
+      "commercial",
+      "container"
+    ],
+    "fbx": "wooden_crate_01/wooden_crate_01_1k.fbx",
+    "textures": [
+      "wooden_crate_01/textures/wooden_crate_01_diff_1k.jpg",
+      "wooden_crate_01/textures/wooden_crate_01_metal_1k.exr",
+      "wooden_crate_01/textures/wooden_crate_01_nor_gl_1k.exr",
+      "wooden_crate_01/textures/wooden_crate_01_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_crate_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.825,
+      0.409,
+      0.35
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 6576,
+    "bytes": 2995926,
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_crate_01"
+  },
+  {
+    "id": "wooden_military_crate",
+    "name": "Wooden Military Crate",
+    "need": "wooden crate B (open plank crate)",
+    "categories": [
+      "collection: project_lighthouse",
+      "containers"
+    ],
+    "tags": [
+      "military",
+      "crate",
+      "box",
+      "army",
+      "chest",
+      "ammunition crate",
+      "wooden",
+      "weathered",
+      "worn"
+    ],
+    "fbx": "wooden_military_crate/wooden_military_crate_1k.fbx",
+    "textures": [
+      "wooden_military_crate/textures/wooden_military_crate_diff_1k.jpg",
+      "wooden_military_crate/textures/wooden_military_crate_metal_1k.exr",
+      "wooden_military_crate/textures/wooden_military_crate_nor_gl_1k.exr",
+      "wooden_military_crate/textures/wooden_military_crate_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_military_crate",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.242,
+      0.52,
+      0.465
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 22986,
+    "bytes": 4080409,
+    "authors": [
+      "Prabhjinder Singh"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_military_crate"
+  },
+  {
+    "id": "wine_barrel_01",
+    "name": "Wine Barrel 01",
+    "need": "barrel A (wooden cask)",
+    "categories": [
+      "containers"
+    ],
+    "tags": [
+      "barrel",
+      "wine",
+      "celler",
+      "old",
+      "worn",
+      "grape",
+      "farmhouse",
+      "farm"
+    ],
+    "fbx": "wine_barrel_01/wine_barrel_01_1k.fbx",
+    "textures": [
+      "wine_barrel_01/textures/wine_barrel_01_diff_1k.jpg",
+      "wine_barrel_01/textures/wine_barrel_01_metal_1k.exr",
+      "wine_barrel_01/textures/wine_barrel_01_nor_gl_1k.exr",
+      "wine_barrel_01/textures/wine_barrel_01_rough_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wine_barrel_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.742,
+      0.756,
+      0.871
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 10820,
+    "bytes": 2098655,
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wine_barrel_01"
+  },
+  {
+    "id": "Barrel_01",
+    "name": "Barrel_01",
+    "need": "barrel B (rusty red oil drum)",
+    "categories": [
+      "industrial",
+      "containers"
+    ],
+    "tags": [
+      "barrel",
+      "oil",
+      "explosive",
+      "radioactive",
+      "metal",
+      "red barrel",
+      "oil barrel",
+      "drums",
+      "fuel barrel",
+      "explosive barrel",
+      "industrial"
+    ],
+    "fbx": "Barrel_01/Barrel_01_1k.fbx",
+    "textures": [
+      "Barrel_01/textures/Barrel_01_explosive_diff_1k.png",
+      "Barrel_01/textures/Barrel_01_explosive_metallic_1k.png",
+      "Barrel_01/textures/Barrel_01_explosive_nor_gl_1k.png",
+      "Barrel_01/textures/Barrel_01_explosive_roughness_1k.png"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/Barrel_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.563,
+      0.563,
+      0.88
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 2682,
+    "bytes": 4024268,
+    "authors": [
+      "Jorge Camacho"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/Barrel_01"
+  },
+  {
+    "id": "wooden_bucket_01",
+    "name": "Wooden Bucket 01",
+    "need": "wooden bucket",
+    "categories": [
+      "props",
+      "containers",
+      "collection: smugglers_cove"
+    ],
+    "tags": [
+      "wooden",
+      "bucket",
+      "old",
+      "worn",
+      "wood",
+      "prop",
+      "container"
+    ],
+    "fbx": "wooden_bucket_01/wooden_bucket_01_1k.fbx",
+    "textures": [
+      "wooden_bucket_01/textures/wooden_bucket_01_diff_1k.jpg",
+      "wooden_bucket_01/textures/wooden_bucket_01_metal_1k.exr",
+      "wooden_bucket_01/textures/wooden_bucket_01_nor_gl_1k.exr",
+      "wooden_bucket_01/textures/wooden_bucket_01_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_bucket_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.367,
+      0.342,
+      0.55
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 5116,
+    "bytes": 3810857,
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_bucket_01"
+  },
+  {
+    "id": "compost_bag_02",
+    "name": "Compost Bag 02",
+    "need": "sacks (dirty woven sack of soil)",
+    "categories": [
+      "containers",
+      "industrial",
+      "collection: the_shed"
+    ],
+    "tags": [
+      "outdoor",
+      "botany",
+      "greenhouse",
+      "landscaping",
+      "shed",
+      "gardening",
+      "fertilizer",
+      "soil"
+    ],
+    "fbx": "compost_bag_02/compost_bag_02_1k.fbx",
+    "textures": [
+      "compost_bag_02/textures/compost_bag_02_diff_1k.jpg",
+      "compost_bag_02/textures/compost_bag_02_nor_gl_1k.exr",
+      "compost_bag_02/textures/compost_bag_02_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/compost_bag_02",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.539,
+      0.471,
+      0.434
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 12096,
+    "bytes": 3546302,
+    "authors": [
+      "Satyaki Mandal"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/compost_bag_02"
+  },
+  {
+    "id": "Lantern_01",
+    "name": "Lantern 01",
+    "need": "kerosene/oil lantern",
+    "categories": [
+      "props",
+      "lighting"
+    ],
+    "tags": [
+      "prop",
+      "metal",
+      "glass",
+      "lantern",
+      "antique",
+      "vintage",
+      "hurricane",
+      "lamp",
+      "bronze",
+      "oldfashioned",
+      "brass",
+      "copper"
+    ],
+    "fbx": "Lantern_01/Lantern_01_1k.fbx",
+    "textures": [
+      "Lantern_01/textures/Lantern_01_brass_diff_1k.png",
+      "Lantern_01/textures/Lantern_01_brass_metallic_1k.png",
+      "Lantern_01/textures/Lantern_01_brass_nor_gl_1k.png",
+      "Lantern_01/textures/Lantern_01_brass_opacity_1k.png",
+      "Lantern_01/textures/Lantern_01_brass_roughness_1k.png"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/Lantern_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.122,
+      0.097,
+      0.294
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 33902,
+    "bytes": 14221925,
+    "authors": [
+      "Rajil Jose Macatangay"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/Lantern_01"
+  },
+  {
+    "id": "vintage_oil_lamp",
+    "name": "Vintage Oil Lamp",
+    "need": "oil table lamp",
+    "categories": [
+      "lighting",
+      "decorative"
+    ],
+    "tags": [
+      "lamp",
+      "oil",
+      "antique",
+      "victorian",
+      "manor",
+      "historic"
+    ],
+    "fbx": "vintage_oil_lamp/vintage_oil_lamp_1k.fbx",
+    "textures": [
+      "vintage_oil_lamp/textures/vintage_oil_lamp_diff_1k.jpg",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_flame_alpha_1k.png",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_flame_diff_1k.png",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_glass_alpha_1k.png",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_glass_diff_1k.png",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_glass_metal_1k.png",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_glass_nor_gl_1k.png",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_glass_rough_1k.png",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_metal_1k.exr",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_nor_gl_1k.exr",
+      "vintage_oil_lamp/textures/vintage_oil_lamp_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/vintage_oil_lamp",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.22,
+      0.22,
+      0.802
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 7208,
+    "bytes": 2934233,
+    "authors": [
+      "Monsta3D"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/vintage_oil_lamp"
+  },
+  {
+    "id": "wooden_candlestick",
+    "name": "Wooden Candlestick",
+    "need": "candle holder/candle",
+    "categories": [
+      "decorative",
+      "lighting"
+    ],
+    "tags": [
+      "old",
+      "antique",
+      "vintage",
+      "fancy",
+      "candle",
+      "historic",
+      "victorian"
+    ],
+    "fbx": "wooden_candlestick/wooden_candlestick_1k.fbx",
+    "textures": [
+      "wooden_candlestick/textures/wooden_candlestick_diff_1k.jpg",
+      "wooden_candlestick/textures/wooden_candlestick_disp_1k.png",
+      "wooden_candlestick/textures/wooden_candlestick_nor_gl_1k.exr",
+      "wooden_candlestick/textures/wooden_candlestick_rough_1k.exr",
+      "wooden_candlestick/textures/wooden_candlestick_sss_1k.png"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_candlestick",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.098,
+      0.1,
+      0.22
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 3328,
+    "bytes": 9460788,
+    "authors": [
+      "Josh Dean"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_candlestick"
+  },
+  {
+    "id": "hanging_industrial_lamp",
+    "name": "Hanging Industrial Lamp",
+    "need": "old pendant/industrial ceiling lamp",
+    "categories": [
+      "lighting"
+    ],
+    "tags": [
+      "industrial lighting",
+      "hanging lamp",
+      "warehouse lighting",
+      "bunker",
+      "metal lamp",
+      "factory",
+      "warehouse"
+    ],
+    "fbx": "hanging_industrial_lamp/hanging_industrial_lamp_1k.fbx",
+    "textures": [
+      "hanging_industrial_lamp/textures/hanging_industrial_lamp_diff_1k.jpg",
+      "hanging_industrial_lamp/textures/hanging_industrial_lamp_emissive_1k.png",
+      "hanging_industrial_lamp/textures/hanging_industrial_lamp_glass_nor_gl_1k.png",
+      "hanging_industrial_lamp/textures/hanging_industrial_lamp_metal_1k.exr",
+      "hanging_industrial_lamp/textures/hanging_industrial_lamp_nor_gl_1k.exr",
+      "hanging_industrial_lamp/textures/hanging_industrial_lamp_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/hanging_industrial_lamp",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.55,
+      0.55,
+      1.355
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 9530,
+    "bytes": 8956310,
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/hanging_industrial_lamp"
+  },
+  {
+    "id": "mantel_clock_01",
+    "name": "Mantel Clock 01",
+    "need": "mantel clock",
+    "categories": [
+      "decorative",
+      "appliances",
+      "rigged"
+    ],
+    "tags": [
+      "vintage",
+      "antique",
+      "old",
+      "clock",
+      "time",
+      "wooden",
+      "shelf",
+      "mantel",
+      "fireplace",
+      "ornate"
+    ],
+    "fbx": "mantel_clock_01/mantel_clock_01_1k.fbx",
+    "textures": [
+      "mantel_clock_01/textures/mantel_clock_01_anisotropy_angle_1k.png",
+      "mantel_clock_01/textures/mantel_clock_01_anisotropy_level_1k.png",
+      "mantel_clock_01/textures/mantel_clock_01_diff_1k.jpg",
+      "mantel_clock_01/textures/mantel_clock_01_metal_1k.exr",
+      "mantel_clock_01/textures/mantel_clock_01_nor_gl_1k.exr",
+      "mantel_clock_01/textures/mantel_clock_01_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/mantel_clock_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.484,
+      0.251,
+      0.161
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 29742,
+    "bytes": 4063919,
+    "authors": [
+      "Rico Cilliers",
+      "Yann Kervran"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/mantel_clock_01"
+  },
+  {
+    "id": "vintage_telephone_wall_clock",
+    "name": "Vintage Telephone Wall Clock",
+    "need": "old telephone (wall phone with built-in clock; also wall clock)",
+    "categories": [
+      "props",
+      "decorative",
+      "wall decoration",
+      "collection: project_lighthouse"
+    ],
+    "tags": [
+      "old",
+      "vintage",
+      "antique",
+      "rotary phone",
+      "ornate",
+      "red"
+    ],
+    "fbx": "vintage_telephone_wall_clock/vintage_telephone_wall_clock_1k.fbx",
+    "textures": [
+      "vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_alpha_1k.png",
+      "vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_diff_1k.jpg",
+      "vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_metal_1k.exr",
+      "vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_nor_gl_1k.exr",
+      "vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/vintage_telephone_wall_clock",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.343,
+      0.193,
+      0.501
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 15864,
+    "bytes": 4078968,
+    "authors": [
+      "Adrian C"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/vintage_telephone_wall_clock"
+  },
+  {
+    "id": "book_encyclopedia_set_01",
+    "name": "Book Encyclopedia Set 01",
+    "need": "row of old books",
+    "categories": [
+      "props",
+      "decorative",
+      "books"
+    ],
+    "tags": [
+      "bookshelf",
+      "books",
+      "library",
+      "reading",
+      "encyclopedia",
+      "set"
+    ],
+    "fbx": "book_encyclopedia_set_01/book_encyclopedia_set_01_1k.fbx",
+    "textures": [
+      "book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_diff_1k.png",
+      "book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_metallic_1k.png",
+      "book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_nor_gl_1k.png",
+      "book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_roughness_1k.png",
+      "book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_diff_1k.png",
+      "book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_nor_gl_1k.png",
+      "book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_roughness_1k.png"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/book_encyclopedia_set_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.551,
+      0.163,
+      0.237
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 67306,
+    "bytes": 3891363,
+    "authors": [
+      "John Malcolm"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/book_encyclopedia_set_01"
+  },
+  {
+    "id": "wine_bottles_01",
+    "name": "Wine Bottles 01",
+    "need": "bottles/jars/jugs",
+    "categories": [
+      "props",
+      "containers",
+      "dishes"
+    ],
+    "tags": [
+      "wine",
+      "drink",
+      "bottle",
+      "champagne",
+      "grape",
+      "farmhouse",
+      "vineyard"
+    ],
+    "fbx": "wine_bottles_01/wine_bottles_01_1k.fbx",
+    "textures": [
+      "wine_bottles_01/textures/wine_bottles_01_alpha_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_diff_1k.jpg",
+      "wine_bottles_01/textures/wine_bottles_01_label_clearwater_crystals_01_alpha_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_clearwater_crystals_01_diff_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_clearwater_crystals_01_metal_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_clearwater_crystals_01_rough_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_01_alpha_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_01_diff_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_01_metal_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_01_rough_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_02_alpha_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_02_diff_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_02_metal_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_02_rough_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_intertwine_01_alpha_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_intertwine_01_diff_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_intertwine_01_metal_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_label_intertwine_01_rough_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_metal_1k.exr",
+      "wine_bottles_01/textures/wine_bottles_01_nor_gl_1k.exr",
+      "wine_bottles_01/textures/wine_bottles_01_paper_nor_gl_1k.png",
+      "wine_bottles_01/textures/wine_bottles_01_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wine_bottles_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.676,
+      0.081,
+      0.331
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 28848,
+    "bytes": 10312905,
+    "authors": [
+      "Jurita Burger",
+      "Rico Cilliers"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wine_bottles_01"
+  },
+  {
+    "id": "pot_enamel_01",
+    "name": "Pot Enamel 01",
+    "need": "pots/pans (enamel cooking pot)",
+    "categories": [
+      "props",
+      "decorative",
+      "dishes"
+    ],
+    "tags": [
+      "pot",
+      "container",
+      "cooking",
+      "cookware",
+      "kitchen",
+      "enamel",
+      "crockery",
+      "cuisine"
+    ],
+    "fbx": "pot_enamel_01/pot_enamel_01_1k.fbx",
+    "textures": [
+      "pot_enamel_01/textures/pot_enamel_01_diff_1k.jpg",
+      "pot_enamel_01/textures/pot_enamel_01_metal_1k.exr",
+      "pot_enamel_01/textures/pot_enamel_01_nor_gl_1k.exr",
+      "pot_enamel_01/textures/pot_enamel_01_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/pot_enamel_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.263,
+      0.18,
+      0.178
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 11416,
+    "bytes": 3145224,
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/pot_enamel_01"
+  },
+  {
+    "id": "vintage_electric_kettle",
+    "name": "Vintage Electric Kettle",
+    "need": "kettle",
+    "categories": [
+      "collection: project_lighthouse",
+      "decorative",
+      "appliances"
+    ],
+    "tags": [
+      "old",
+      "vintage",
+      "antique",
+      "electric",
+      "gooseneck spout",
+      "metal",
+      "rusted",
+      "dirty",
+      "traditional"
+    ],
+    "fbx": "vintage_electric_kettle/vintage_electric_kettle_1k.fbx",
+    "textures": [
+      "vintage_electric_kettle/textures/vintage_electric_kettle_alpha_1k.png",
+      "vintage_electric_kettle/textures/vintage_electric_kettle_diff_1k.jpg",
+      "vintage_electric_kettle/textures/vintage_electric_kettle_metal_1k.exr",
+      "vintage_electric_kettle/textures/vintage_electric_kettle_nor_gl_1k.exr",
+      "vintage_electric_kettle/textures/vintage_electric_kettle_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/vintage_electric_kettle",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.321,
+      0.249,
+      0.305
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 14838,
+    "bytes": 3652051,
+    "authors": [
+      "SV Garip"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/vintage_electric_kettle"
+  },
+  {
+    "id": "wooden_cutting_board",
+    "name": "Wooden Cutting Board",
+    "need": "cutting board",
+    "categories": [
+      "props",
+      "food"
+    ],
+    "tags": [
+      "culinary",
+      "cooking",
+      "kitchen",
+      "cutting",
+      "chopping",
+      "cheese",
+      "cooking equipment",
+      "wood"
+    ],
+    "fbx": "wooden_cutting_board/wooden_cutting_board_1k.fbx",
+    "textures": [
+      "wooden_cutting_board/textures/wooden_cutting_board_diff_1k.jpg",
+      "wooden_cutting_board/textures/wooden_cutting_board_nor_gl_1k.exr",
+      "wooden_cutting_board/textures/wooden_cutting_board_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_cutting_board",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.45,
+      0.247,
+      0.041
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 3520,
+    "bytes": 2903963,
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_cutting_board"
+  },
+  {
+    "id": "vintage_radio_transceiver",
+    "name": "Vintage Radio Transceiver",
+    "need": "old radio (transceiver with mic and antenna)",
+    "categories": [
+      "appliances",
+      "electronics",
+      "collection: project_lighthouse"
+    ],
+    "tags": [
+      "military",
+      "army",
+      "communications",
+      "frequency dial",
+      "field radio",
+      "radio",
+      "ww2",
+      "telegraph",
+      "handset",
+      "microphone"
+    ],
+    "fbx": "vintage_radio_transceiver/vintage_radio_transceiver_1k.fbx",
+    "textures": [
+      "vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_diff_1k.png",
+      "vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_metal_1k.png",
+      "vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_nor_gl_1k.png",
+      "vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_rough_1k.png",
+      "vintage_radio_transceiver/textures/vintage_radio_transceiver_diff_1k.jpg",
+      "vintage_radio_transceiver/textures/vintage_radio_transceiver_metal_1k.exr",
+      "vintage_radio_transceiver/textures/vintage_radio_transceiver_nor_gl_1k.exr",
+      "vintage_radio_transceiver/textures/vintage_radio_transceiver_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/vintage_radio_transceiver",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.618,
+      0.418,
+      0.434
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 42350,
+    "bytes": 16561121,
+    "authors": [
+      "Mateusz Sadek"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/vintage_radio_transceiver"
+  },
+  {
+    "id": "fancy_picture_frame_01",
+    "name": "Fancy Picture Frame 01",
+    "need": "picture frame/painting",
+    "categories": [
+      "decorative",
+      "wall decoration"
+    ],
+    "tags": [
+      "art",
+      "vintage",
+      "old",
+      "dutch",
+      "painting",
+      "oil",
+      "antique",
+      "fancy",
+      "frame",
+      "picture"
+    ],
+    "fbx": "fancy_picture_frame_01/fancy_picture_frame_01_1k.fbx",
+    "textures": [
+      "fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_diff_1k.png",
+      "fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_nor_gl_1k.png",
+      "fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_rough_1k.png",
+      "fancy_picture_frame_01/textures/fancy_picture_frame_01_diff_1k.jpg",
+      "fancy_picture_frame_01/textures/fancy_picture_frame_01_nor_gl_1k.exr",
+      "fancy_picture_frame_01/textures/fancy_picture_frame_01_rough_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/fancy_picture_frame_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.603,
+      0.02,
+      0.464
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 938,
+    "bytes": 4202345,
+    "authors": [
+      "Rico Cilliers",
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/fancy_picture_frame_01"
+  },
+  {
+    "id": "ornate_mirror_01",
+    "name": "Ornate Mirror 01",
+    "need": "mirror",
+    "categories": [
+      "decorative",
+      "wall decoration",
+      "furniture"
+    ],
+    "tags": [
+      "decor",
+      "decoration",
+      "ornate",
+      "fancy",
+      "wealthy",
+      "mansion",
+      "manor",
+      "vintage",
+      "victorian",
+      "floral",
+      "gold",
+      "mirror"
+    ],
+    "fbx": "ornate_mirror_01/ornate_mirror_01_1k.fbx",
+    "textures": [
+      "ornate_mirror_01/textures/ornate_mirror_01_diff_1k.jpg",
+      "ornate_mirror_01/textures/ornate_mirror_01_metallic_1k.exr",
+      "ornate_mirror_01/textures/ornate_mirror_01_nor_gl_1k.exr",
+      "ornate_mirror_01/textures/ornate_mirror_01_roughness_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/ornate_mirror_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.486,
+      0.026,
+      0.744
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 14246,
+    "bytes": 1196843,
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/ornate_mirror_01"
+  },
+  {
+    "id": "wooden_ladder",
+    "name": "Wooden Ladder",
+    "need": "ladder",
+    "categories": [
+      "collection: project_lighthouse",
+      "tools",
+      "industrial"
+    ],
+    "tags": [
+      "scaffolding",
+      "steps",
+      "construction",
+      "workshop",
+      "ladder",
+      "step-ladder",
+      "maintenance",
+      "utility",
+      "wooden"
+    ],
+    "fbx": "wooden_ladder/wooden_ladder_1k.fbx",
+    "textures": [
+      "wooden_ladder/textures/wooden_ladder_diff_1k.jpg",
+      "wooden_ladder/textures/wooden_ladder_metal_1k.exr",
+      "wooden_ladder/textures/wooden_ladder_nor_gl_1k.exr",
+      "wooden_ladder/textures/wooden_ladder_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_ladder",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.959,
+      0.5,
+      1.335
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 8492,
+    "bytes": 3435258,
+    "authors": [
+      "Miroslav Turura"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_ladder"
+  },
+  {
+    "id": "metal_toolbox",
+    "name": "Metal Toolbox",
+    "need": "toolbox / hand tools",
+    "categories": [
+      "collection: project_lighthouse",
+      "containers",
+      "tools",
+      "industrial"
+    ],
+    "tags": [
+      "vintage",
+      "rustic",
+      "garage",
+      "workshop",
+      "metal",
+      "storage",
+      "shed",
+      "construction",
+      "carpentry",
+      "tool chest"
+    ],
+    "fbx": "metal_toolbox/metal_toolbox_1k.fbx",
+    "textures": [
+      "metal_toolbox/textures/metal_toolbox_diff_1k.jpg",
+      "metal_toolbox/textures/metal_toolbox_metal_1k.exr",
+      "metal_toolbox/textures/metal_toolbox_nor_gl_1k.exr",
+      "metal_toolbox/textures/metal_toolbox_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/metal_toolbox",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.4,
+      0.292,
+      0.347
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 14228,
+    "bytes": 3660684,
+    "authors": [
+      "Mateusz Sadek"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/metal_toolbox"
+  },
+  {
+    "id": "metal_jerrycan",
+    "name": "Metal Jerrycan",
+    "need": "jerrycan",
+    "categories": [
+      "collection: project_lighthouse",
+      "props",
+      "containers"
+    ],
+    "tags": [
+      "old",
+      "worn",
+      "rusted",
+      "petrol",
+      "gasoline",
+      "gas",
+      "fuel",
+      "red",
+      "metal"
+    ],
+    "fbx": "metal_jerrycan/metal_jerrycan_1k.fbx",
+    "textures": [
+      "metal_jerrycan/textures/metal_jerrycan_diff_1k.jpg",
+      "metal_jerrycan/textures/metal_jerrycan_metal_1k.exr",
+      "metal_jerrycan/textures/metal_jerrycan_nor_gl_1k.exr",
+      "metal_jerrycan/textures/metal_jerrycan_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/metal_jerrycan",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.35,
+      0.172,
+      0.455
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 20022,
+    "bytes": 4699892,
+    "authors": [
+      "Sean Buckley"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/metal_jerrycan"
+  },
+  {
+    "id": "lifebuoy",
+    "name": "Lifebuoy",
+    "need": "nautical item (life buoy)",
+    "categories": [
+      "collection: project_lighthouse",
+      "wall decoration",
+      "industrial"
+    ],
+    "tags": [
+      "weathered",
+      "safety",
+      "lifering",
+      "marine",
+      "nautical",
+      "flotation device",
+      "life preserver"
+    ],
+    "fbx": "lifebuoy/lifebuoy_1k.fbx",
+    "textures": [
+      "lifebuoy/textures/lifebuoy_diff_1k.jpg",
+      "lifebuoy/textures/lifebuoy_metal_1k.exr",
+      "lifebuoy/textures/lifebuoy_nor_gl_1k.exr",
+      "lifebuoy/textures/lifebuoy_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/lifebuoy",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.783,
+      0.155,
+      0.841
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 10728,
+    "bytes": 3983814,
+    "authors": [
+      "Hank Kaamura"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/lifebuoy"
+  },
+  {
+    "id": "wooden_axe",
+    "name": "Wooden Axe",
+    "need": "axe",
+    "categories": [
+      "props"
+    ],
+    "tags": [
+      "tool",
+      "axe",
+      "weapon",
+      "sharp",
+      "lumberjack",
+      "forestry",
+      "forestry tools",
+      "chopping",
+      "gardening",
+      "garden",
+      "firewood",
+      "camping",
+      "survival",
+      "hand tool"
+    ],
+    "fbx": "wooden_axe/wooden_axe_1k.fbx",
+    "textures": [
+      "wooden_axe/textures/wooden_axe_diff_1k.jpg",
+      "wooden_axe/textures/wooden_axe_metal_1k.exr",
+      "wooden_axe/textures/wooden_axe_nor_gl_1k.exr",
+      "wooden_axe/textures/wooden_axe_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/wooden_axe",
+    "resolution": "1k",
+    "dimensions_m": [
+      0.047,
+      0.214,
+      0.63
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 3348,
+    "bytes": 2958854,
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/wooden_axe"
+  },
+  {
+    "id": "scandinavian_masonry_heater",
+    "name": "Scandinavian Masonry Heater",
+    "need": "old stove/heater",
+    "categories": [
+      "appliances"
+    ],
+    "tags": [
+      "heater",
+      "home heating",
+      "furnace",
+      "fireplace",
+      "wood stove",
+      "central heating"
+    ],
+    "fbx": "scandinavian_masonry_heater/scandinavian_masonry_heater_1k.fbx",
+    "textures": [
+      "scandinavian_masonry_heater/textures/scandinavian_masonry_heater_diff_1k.jpg",
+      "scandinavian_masonry_heater/textures/scandinavian_masonry_heater_metal_1k.exr",
+      "scandinavian_masonry_heater/textures/scandinavian_masonry_heater_nor_gl_1k.exr",
+      "scandinavian_masonry_heater/textures/scandinavian_masonry_heater_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/scandinavian_masonry_heater",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.168,
+      1.335,
+      2.36
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 9350,
+    "bytes": 3889587,
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/scandinavian_masonry_heater"
+  },
+  {
+    "id": "tree_stump_01",
+    "name": "Tree Stump 01",
+    "need": "tree stump",
+    "categories": [
+      "nature",
+      "plants",
+      "ground cover",
+      "trees",
+      "collection: pine_forest"
+    ],
+    "tags": [
+      "tree",
+      "trunk",
+      "stump",
+      "dead tree",
+      "bark",
+      "forest",
+      "natural",
+      "nature",
+      "woodland",
+      "foliage",
+      "environment",
+      "forest floor",
+      "leaf",
+      "dead",
+      "roots",
+      "decayed",
+      "log",
+      "dry",
+      "mossy",
+      "debris",
+      "ground cover",
+      "moss",
+      "rough texture"
+    ],
+    "fbx": "tree_stump_01/tree_stump_01_1k.fbx",
+    "textures": [
+      "tree_stump_01/textures/tree_stump_01_diff_1k.jpg",
+      "tree_stump_01/textures/tree_stump_01_nor_gl_1k.exr",
+      "tree_stump_01/textures/tree_stump_01_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/tree_stump_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.426,
+      1.59,
+      0.573
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 41046,
+    "bytes": 7262685,
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/tree_stump_01"
+  },
+  {
+    "id": "boulder_01",
+    "name": "Boulder 01",
+    "need": "rock/boulder A (large boulder)",
+    "categories": [
+      "rocks",
+      "nature",
+      "collection: verdant_trail"
+    ],
+    "tags": [
+      "rocks",
+      "boulder",
+      "lichen",
+      "landscape",
+      "rock",
+      "geology",
+      "formation",
+      "weathered",
+      "rock face",
+      "cliff"
+    ],
+    "fbx": "boulder_01/boulder_01_1k.fbx",
+    "textures": [
+      "boulder_01/textures/boulder_01_diff_1k.jpg",
+      "boulder_01/textures/boulder_01_nor_gl_1k.exr",
+      "boulder_01/textures/boulder_01_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/boulder_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      1.273,
+      1.831,
+      1.004
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 123976,
+    "has_lods": true,
+    "bytes": 10388131,
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/boulder_01"
+  },
+  {
+    "id": "rock_moss_set_01",
+    "name": "Rock Moss Set 01",
+    "need": "rocks/boulders B+C (set of six mossy rocks)",
+    "categories": [
+      "rocks",
+      "nature",
+      "collection: pine_forest"
+    ],
+    "tags": [
+      "rocks",
+      "outdoor",
+      "stones",
+      "pebbles",
+      "rock",
+      "dirt"
+    ],
+    "fbx": "rock_moss_set_01/rock_moss_set_01_1k.fbx",
+    "textures": [
+      "rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg",
+      "rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.exr",
+      "rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/rock_moss_set_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      8.005,
+      6.949,
+      1.768
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 63127,
+    "bytes": 4475602,
+    "authors": [
+      "Kless Gyzen"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/rock_moss_set_01"
+  },
+  {
+    "id": "rock_face_01",
+    "name": "Rock Face 01",
+    "need": "cliff/rock formation",
+    "categories": [
+      "rocks",
+      "nature",
+      "collection: verdant_trail"
+    ],
+    "tags": [
+      "cliff",
+      "landscape",
+      "rock face",
+      "rock",
+      "formation",
+      "geology",
+      "weathered",
+      "lichen",
+      "rugged",
+      "outdoors",
+      "rocky surface",
+      "environment",
+      "natural"
+    ],
+    "fbx": "rock_face_01/rock_face_01_1k.fbx",
+    "textures": [
+      "rock_face_01/textures/rock_face_01_diff_1k.jpg",
+      "rock_face_01/textures/rock_face_01_nor_gl_1k.exr",
+      "rock_face_01/textures/rock_face_01_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/rock_face_01",
+    "resolution": "1k",
+    "dimensions_m": [
+      7.108,
+      5.624,
+      4.98
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 20174,
+    "bytes": 4164274,
+    "authors": [
+      "Dario Barresi"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/rock_face_01"
+  },
+  {
+    "id": "dead_tree_trunk",
+    "name": "Dead Tree Trunk",
+    "need": "dead tree (fallen dead trunk/log; also usable as log)",
+    "categories": [
+      "nature",
+      "plants",
+      "ground cover",
+      "collection: pine_forest",
+      "collection: verdant_trail"
+    ],
+    "tags": [
+      "log",
+      "dead tree",
+      "tree",
+      "trunk",
+      "bark",
+      "natural",
+      "foliage",
+      "nature",
+      "forest",
+      "plant",
+      "dead",
+      "dry",
+      "woodland",
+      "decayed",
+      "rough texture",
+      "forest floor"
+    ],
+    "fbx": "dead_tree_trunk/dead_tree_trunk_1k.fbx",
+    "textures": [
+      "dead_tree_trunk/textures/dead_tree_trunk_diff_1k.jpg",
+      "dead_tree_trunk/textures/dead_tree_trunk_nor_gl_1k.exr",
+      "dead_tree_trunk/textures/dead_tree_trunk_rough_1k.exr"
+    ],
+    "unity_folder": "Assets/Art/Models/PH/dead_tree_trunk",
+    "resolution": "1k",
+    "dimensions_m": [
+      3.051,
+      0.278,
+      0.29
+    ],
+    "dimensions_axes": "x,y,z in Blender space (Z up; z = height)",
+    "polycount": 101802,
+    "bytes": 11167379,
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0",
+    "source_url": "https://polyhaven.com/a/dead_tree_trunk"
+  }
+]
